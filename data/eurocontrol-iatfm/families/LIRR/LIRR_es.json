@@ -1,27 +1,49 @@
 [
   {
     "id": "LICACR",
-    "positionPriority": []
+    "positionPriority": [
+      "LICA_ES0_APP",
+      "LIRR_ES_CTR",
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LICJCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LICJ_APP",
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LICTCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LICT_APP",
+      "LIRR_MIL_CTR",
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LICZCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_MIL_CTR",
+      "LIRR_ES_CTR",
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LIEACR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIEO_EW0_APP",
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIEDCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIEE_MIL_APP",
+      "LIEE_APP",
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIRLCR",
@@ -37,35 +59,70 @@
   },
   {
     "id": "LIRNCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRN_TWR",
+      "LIRN_US0_APP",
+      "LIRR_TS_CTR",
+      "LIRR_US_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRPCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRP_APP",
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRAEL",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRF_AEM_APP",
+      "LIRF_TW1_APP",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRAEM",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRF_AEM_APP",
+      "LIRF_TW1_APP",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRAET",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRF_AET_APP",
+      "LIRF_TW1_APP",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRAWL",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRF_AWL_APP",
+      "LIRF_AEM_APP",
+      "LIRF_TW1_APP",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRAWM",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRF_AWL_APP",
+      "LIRF_AEM_APP",
+      "LIRF_TW1_APP",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRCN1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NC_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRCN2",
@@ -101,11 +158,15 @@
   },
   {
     "id": "LIRREE1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIRREE2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIRREE3",
@@ -127,7 +188,9 @@
   },
   {
     "id": "LIRREE6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIRREE7",
@@ -137,55 +200,80 @@
   },
   {
     "id": "LIRREE8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIRRES0",
-    "positionPriority": []
+    "positionPriority": [
+      "LICA_ES0_APP",
+      "LIRR_ES_CTR",
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LIRRES1",
     "positionPriority": [
+      "LIRR_ES_CTR",
       "LIRR_SU_CTR"
     ]
   },
   {
     "id": "LIRRES2",
     "positionPriority": [
+      "LIRR_ES_CTR",
       "LIRR_SU_CTR"
     ]
   },
   {
     "id": "LIRRES3",
     "positionPriority": [
+      "LIRR_ES_CTR",
       "LIRR_SU_CTR"
     ]
   },
   {
     "id": "LIRRES4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_ES_CTR",
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LIRRES5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_ES_CTR",
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LIRRES6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_ES_CTR",
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LIRRES7",
     "positionPriority": [
+      "LIRR_ES_CTR",
       "LIRR_SU_CTR"
     ]
   },
   {
     "id": "LIRRES8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_ES_CTR",
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LIRREW0",
-    "positionPriority": []
+    "positionPriority": [
+      "LIEO_EW0_APP",
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIRREW1",
@@ -207,15 +295,21 @@
   },
   {
     "id": "LIRREW4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIRREW5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIRREW6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIRREW7",
@@ -225,15 +319,22 @@
   },
   {
     "id": "LIRREW8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIRREWA",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_EW_CTR"
+    ]
   },
   {
     "id": "LIRRND1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NC_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRND2",
@@ -283,15 +384,21 @@
   },
   {
     "id": "LIRRNE4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRNE5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRNE6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRNE7",
@@ -301,11 +408,15 @@
   },
   {
     "id": "LIRRNE8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRNN0",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRNW1",
@@ -330,15 +441,24 @@
   },
   {
     "id": "LIRRNW4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRNW5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRNW6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRNW7",
@@ -349,7 +469,10 @@
   },
   {
     "id": "LIRRNW8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRROV1",
@@ -377,15 +500,27 @@
   },
   {
     "id": "LIRROV4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_OV_CTR",
+      "LIRR_TS_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRROV5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_OV_CTR",
+      "LIRR_TS_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRROV6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_OV_CTR",
+      "LIRR_TS_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRROV7",
@@ -397,20 +532,27 @@
   },
   {
     "id": "LIRROV8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_OV_CTR",
+      "LIRR_TS_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRPN1",
     "positionPriority": [
-      "LIRR_PN1_APP",
-      "LIRR_TW1_APP"
+      "LIRF_PN1_APP",
+      "LIRF_TW1_APP",
+      "LIRR_NE_CTR"
     ]
   },
   {
     "id": "LIRRPS1",
     "positionPriority": [
-      "LIRR_PS1_APP",
-      "LIRR_PN1_APP"
+      "LIRF_PS1_APP",
+      "LIRF_PN1_APP",
+      "LIRF_TW1_APP",
+      "LIRR_NE_CTR"
     ]
   },
   {
@@ -433,15 +575,21 @@
   },
   {
     "id": "LIRRSU4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LIRRSU5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LIRRSU6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LIRRSU7",
@@ -451,7 +599,9 @@
   },
   {
     "id": "LIRRSU8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_SU_CTR"
+    ]
   },
   {
     "id": "LIRRTE1",
@@ -480,15 +630,24 @@
   },
   {
     "id": "LIRRTS4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_TS_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRTS5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_TS_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRTS6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_TS_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRTS7",
@@ -499,19 +658,34 @@
   },
   {
     "id": "LIRRTS8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_TS_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRTW1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRF_TW1_APP",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRUS0",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRN_US0_APP",
+      "LIRR_TS_CTR",
+      "LIRR_US_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRUS1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_TS_CTR",
+      "LIRR_US_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRUS2",
@@ -539,11 +713,19 @@
   },
   {
     "id": "LIRRUS5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_US_CTR",
+      "LIRR_TS_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRUS6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_US_CTR",
+      "LIRR_TS_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRUS7",
@@ -555,50 +737,90 @@
   },
   {
     "id": "LIRRUS8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_US_CTR",
+      "LIRR_TS_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRUSA",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRN_US0_APP",
+      "LIRR_TS_CTR",
+      "LIRR_US_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRWE1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRWE2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRWE3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRWE4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRWE5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRWE6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRWE7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRWE8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRR_NW_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRSCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRS_APP",
+      "LIRR_MIL_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRZCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRZ_APP",
+      "LIRR_NE_CTR"
+    ]
   }
 ]
