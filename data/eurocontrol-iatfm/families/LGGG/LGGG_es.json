@@ -1,21 +1,26 @@
 [
   {
     "id": "LGADTA1",
-    "positionPriority": []
+    "positionPriority": [
+      "LGAD_APP",
+      "LGAD_MIL_APP",
+    ]
   },
   {
     "id": "LGADTA2",
-    "positionPriority": []
+    "positionPriority": [
+      "LGAD_APP",
+      "LGAD_MIL_APP",
+    ]
   },
   {
     "id": "LGAVTA",
     "positionPriority": [
-      "LGAV_APP"
+      "LGAV_APP",
+      "LGMD_W_CTR",
+      "LGMD_S_CTR",
+      "LGMD_CTR"
     ]
-  },
-  {
-    "id": "LGGGAL1",
-    "positionPriority": []
   },
   {
     "id": "LGGGKAVL",
@@ -32,79 +37,102 @@
   {
     "id": "LGGGKFNL",
     "positionPriority": [
+      "LGGG_W_CTR",
       "LGGG_CTR"
     ]
   },
   {
     "id": "LGGGKFNU",
     "positionPriority": [
+      "LGGG_W_CTR",
       "LGGG_CTR"
     ]
   },
   {
     "id": "LGGGKRKL",
     "positionPriority": [
+      "LGGG_W_CTR",
       "LGGG_CTR"
     ]
   },
   {
     "id": "LGGGKRKU",
     "positionPriority": [
+      "LGGG_W_CTR",
       "LGGG_CTR"
     ]
   },
   {
     "id": "LGGGMILL",
     "positionPriority": [
+      "LGGG_MSE_CTR",
+      "LGGG_E_CTR",
       "LGGG_CTR"
     ]
   },
   {
     "id": "LGGGMILU",
     "positionPriority": [
+      "LGGG_MSE_CTR",
+      "LGGG_E_CTR",
       "LGGG_CTR"
     ]
   },
   {
     "id": "LGGGPLH",
     "positionPriority": [
+      "LGGG_W_CTR",
       "LGGG_CTR"
     ]
   },
   {
     "id": "LGGGRDSL",
     "positionPriority": [
+      "LGGG_RDE_CTR",
+      "LGGG_E_CTR",
       "LGGG_CTR"
     ]
   },
   {
     "id": "LGGGRDSU",
     "positionPriority": [
+      "LGGG_RDE_CTR",
+      "LGGG_E_CTR",
       "LGGG_CTR"
     ]
   },
   {
     "id": "LGGGSITL",
     "positionPriority": [
+      "LGGG_MSE_CTR",
+      "LGGG_E_CTR",
       "LGGG_CTR"
     ]
   },
   {
     "id": "LGGGSITU",
     "positionPriority": [
+      "LGGG_MSE_CTR",
+      "LGGG_E_CTR",
       "LGGG_CTR"
     ]
   },
   {
     "id": "LGIRTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LGIR_APP"
+    ]
   },
   {
     "id": "LGKRTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LGKR_APP"
+    ]
   },
   {
     "id": "LGRPTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LGRP_APP"
+    ]
   }
 ]
