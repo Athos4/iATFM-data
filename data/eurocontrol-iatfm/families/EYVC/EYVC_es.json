@@ -1,18 +1,26 @@
 [
   {
     "id": "EYVCE",
-    "positionPriority": []
+    "positionPriority": [
+      "EYVL_CTR"
+    ]
   },
   {
     "id": "EYVCL",
-    "positionPriority": []
+    "positionPriority": [
+      "EYVL_CTR"
+    ]
   },
   {
     "id": "EYVCM",
-    "positionPriority": []
+    "positionPriority": [
+      "EYVL_CTR"
+    ]
   },
   {
     "id": "EYVCU",
-    "positionPriority": []
+    "positionPriority": [
+      "EYVL_CTR"
+    ]
   }
 ]
