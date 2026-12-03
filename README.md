@@ -1,6 +1,12 @@
 # iATFM-data
 You will find on this repository all the data file loaded by iatfm.com.
 
+## Elementary sector assignments
+
+Edit `data/eurocontrol-iatfm/families/<family>/<family>_es.json` to change the positions responsible for an ES. Each ES identifier appears in one family file. The first callsign in `positionPriority` has the highest priority. An empty array keeps the ES registered without assigning a position.
+
+When moving an ES, move its entire entry, including the ordered callsigns. Register new family files in the manifest's `sector-position-priority` dataset. Sector geometry remains in the unit exports.
+
 ## **_sectors.json:
 List of elementary sector per country. The wildcard ** is for the ICAO 2 letter code for each country. If the 2 letter code is X*, it means it's merge of multiple country.
 | Parameter | Description |
