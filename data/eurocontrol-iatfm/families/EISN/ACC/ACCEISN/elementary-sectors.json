@@ -1,5 +1,45 @@
 [
   {
+    "id": "EICKCR",
+    "positionPriority": []
+  },
+  {
+    "id": "EIDLCR",
+    "positionPriority": []
+  },
+  {
+    "id": "EIKNCTR1",
+    "positionPriority": []
+  },
+  {
+    "id": "EIKNE2",
+    "positionPriority": []
+  },
+  {
+    "id": "EIKNNE",
+    "positionPriority": []
+  },
+  {
+    "id": "EIKNNW",
+    "positionPriority": []
+  },
+  {
+    "id": "EIKNSE",
+    "positionPriority": []
+  },
+  {
+    "id": "EIKNSW",
+    "positionPriority": []
+  },
+  {
+    "id": "EIKYCR",
+    "positionPriority": []
+  },
+  {
+    "id": "EISGCR",
+    "positionPriority": []
+  },
+  {
     "id": "EISN1AS",
     "positionPriority": [
       "EISN_A_CTR",
@@ -561,6 +601,10 @@
   },
   {
     "id": "EISNSOTA",
+    "positionPriority": []
+  },
+  {
+    "id": "EIWFCR",
     "positionPriority": []
   }
 ]

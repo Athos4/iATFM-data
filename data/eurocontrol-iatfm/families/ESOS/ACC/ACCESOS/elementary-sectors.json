@@ -1,10 +1,26 @@
 [
   {
+    "id": "ESGJTA",
+    "positionPriority": []
+  },
+  {
     "id": "ESNDTA",
     "positionPriority": []
   },
   {
     "id": "ESNNTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ESNQTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ESNSTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ESNUTA",
     "positionPriority": []
   },
   {
@@ -16,7 +32,15 @@
     "positionPriority": []
   },
   {
+    "id": "ESOECR",
+    "positionPriority": []
+  },
+  {
     "id": "ESOETA",
+    "positionPriority": []
+  },
+  {
+    "id": "ESOKCR",
     "positionPriority": []
   },
   {
@@ -68,7 +92,15 @@
     "positionPriority": []
   },
   {
+    "id": "ESOWCR",
+    "positionPriority": []
+  },
+  {
     "id": "ESPATA",
+    "positionPriority": []
+  },
+  {
+    "id": "ESSACR",
     "positionPriority": []
   },
   {
@@ -89,6 +121,10 @@
   },
   {
     "id": "ESSDTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ESSVTA",
     "positionPriority": []
   }
 ]

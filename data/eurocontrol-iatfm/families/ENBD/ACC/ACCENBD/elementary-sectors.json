@@ -1,5 +1,13 @@
 [
   {
+    "id": "ENANTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENATTA",
+    "positionPriority": []
+  },
+  {
     "id": "ENBD18",
     "positionPriority": []
   },
@@ -49,6 +57,46 @@
   },
   {
     "id": "ENBDOSS",
+    "positionPriority": []
+  },
+  {
+    "id": "ENBOTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENDUTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENEVTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENJATZ",
+    "positionPriority": []
+  },
+  {
+    "id": "ENNATA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENOLTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENROTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENSBTIA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENTCTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENVATA",
     "positionPriority": []
   }
 ]

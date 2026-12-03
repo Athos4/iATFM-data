@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "id": "LECPAPP",
+    "positionPriority": [
+      "LEPA_FNL_APP",
+      "LEPA_LL1_APP"
+    ]
+  },
+  {
+    "id": "LECPDSX",
+    "positionPriority": []
+  },
+  {
+    "id": "LECPGXX",
+    "positionPriority": []
+  },
+  {
+    "id": "LECPIA06",
+    "positionPriority": [
+      "LEIB_APP"
+    ]
+  },
+  {
+    "id": "LECPIA24",
+    "positionPriority": [
+      "LEIB_APP"
+    ]
+  },
+  {
+    "id": "LECPLNX",
+    "positionPriority": []
+  },
+  {
+    "id": "LECPLSX",
+    "positionPriority": []
+  },
+  {
+    "id": "LECPMAX",
+    "positionPriority": []
+  },
+  {
+    "id": "LECPTXX",
+    "positionPriority": []
+  },
+  {
+    "id": "LEIBAPP",
+    "positionPriority": [
+      "LEIB_APP"
+    ]
+  }
+]

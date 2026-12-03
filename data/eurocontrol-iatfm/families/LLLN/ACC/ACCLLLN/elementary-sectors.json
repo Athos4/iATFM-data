@@ -1,5 +1,17 @@
 [
   {
+    "id": "LLBGTA",
+    "positionPriority": []
+  },
+  {
+    "id": "LLHACR",
+    "positionPriority": []
+  },
+  {
+    "id": "LLIBCR",
+    "positionPriority": []
+  },
+  {
     "id": "LLLLDEP",
     "positionPriority": []
   },
@@ -29,6 +41,14 @@
   },
   {
     "id": "LLLLTLVE",
+    "positionPriority": []
+  },
+  {
+    "id": "LLOVCR",
+    "positionPriority": []
+  },
+  {
+    "id": "LLRDCR",
     "positionPriority": []
   }
 ]

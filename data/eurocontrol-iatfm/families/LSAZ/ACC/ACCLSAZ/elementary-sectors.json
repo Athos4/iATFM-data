@@ -1,5 +1,5 @@
 [
-{
+  {
     "id": "LSAZDELTA",
     "positionPriority": [
       "LSAZ_S_CTR",
@@ -107,5 +107,33 @@
       "LSAZ_S_CTR",
       "LSAS_LM1_CTR"
     ]
+  },
+  {
+    "id": "LSZACR",
+    "positionPriority": []
+  },
+  {
+    "id": "LSZHAPE",
+    "positionPriority": [
+      "LSZH_E_APP",
+      "LSZH_W_APP"
+    ]
+  },
+  {
+    "id": "LSZHAPW",
+    "positionPriority": [
+      "LSZH_W_APP"
+    ]
+  },
+  {
+    "id": "LSZHDEP",
+    "positionPriority": [
+      "LSZH_DEP",
+      "LSZH_W_APP"
+    ]
+  },
+  {
+    "id": "LSZLTA",
+    "positionPriority": []
   }
 ]

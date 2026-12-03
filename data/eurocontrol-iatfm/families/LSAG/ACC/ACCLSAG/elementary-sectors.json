@@ -81,6 +81,10 @@
     ]
   },
   {
+    "id": "LSGCCR",
+    "positionPriority": []
+  },
+  {
     "id": "LSGGMID",
     "positionPriority": [
       "LSGG_APP",
@@ -95,10 +99,18 @@
     ]
   },
   {
+    "id": "LSGSCR",
+    "positionPriority": []
+  },
+  {
     "id": "LSGSTA",
     "positionPriority": [
       "LSGS_APP",
       "LSAG_INS_CTR"
     ]
+  },
+  {
+    "id": "LSZBTA",
+    "positionPriority": []
   }
 ]

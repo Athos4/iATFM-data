@@ -82,5 +82,26 @@
     "positionPriority": [
       "LJLA_CTR"
     ]
+  },
+  {
+    "id": "LJLJCR",
+    "positionPriority": [
+      "LJLJ_TWR",
+      "LJLA_CTR"
+    ]
+  },
+  {
+    "id": "LJMBCR",
+    "positionPriority": [
+      "LJMB_APP",
+      "LJLA_CTR"
+    ]
+  },
+  {
+    "id": "LJPZCR",
+    "positionPriority": [
+      "LJPZ_APP",
+      "LJLA_CTR"
+    ]
   }
 ]
