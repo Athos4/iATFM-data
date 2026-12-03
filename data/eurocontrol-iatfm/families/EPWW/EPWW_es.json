@@ -2,132 +2,190 @@
   {
     "id": "EPGDTA",
     "positionPriority": [
+      "EPGD_APP",
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPKKTA",
     "positionPriority": [
+      "EPKK_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPKTCR",
     "positionPriority": [
+      "EPKK_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPLBTA",
     "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPPOTAN",
     "positionPriority": [
+      "EPPO_APP",
+      "EPWW_N_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPPOTAS",
     "positionPriority": [
+      "EPPO_APP",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPRZCR",
     "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPRZTA",
     "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPSCTA",
     "positionPriority": [
+      "EPWW_N_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPSYTA",
     "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAD11C",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAD1E",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAD1W",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAD23C",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAD2E",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAD3W",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAE",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAMID",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAMO",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAN",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAS",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
   {
     "id": "EPWAW",
     "positionPriority": [
+      "EPWA_APP",
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
       "EPWW_CTR"
     ]
   },
