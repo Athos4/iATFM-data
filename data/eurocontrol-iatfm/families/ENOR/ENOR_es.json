@@ -1,5 +1,98 @@
 [
   {
+    "id": "EEEITA",
+    "positionPriority": [
+      "EEEI_TWR",
+      "EETN_APP",
+      "EETT_W_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
+    "id": "EETNTMA2",
+    "positionPriority": [
+      "EETN_APP",
+      "EETT_W_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
+    "id": "EETNTMA3",
+    "positionPriority": [
+      "EETN_APP",
+      "EETT_W_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
+    "id": "EETTE1",
+    "positionPriority": [
+      "EETT_E_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
+    "id": "EETTE2",
+    "positionPriority": [
+      "EETT_E_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
+    "id": "EETTFED",
+    "positionPriority": [
+      "EETN_APP",
+      "EETT_W_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
+    "id": "EETTFIS",
+    "positionPriority": []
+  },
+  {
+    "id": "EETTW11",
+    "positionPriority": [
+      "EETT_W_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
+    "id": "EETTW12",
+    "positionPriority": [
+      "EETT_W_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
+    "id": "EETTW21",
+    "positionPriority": [
+      "EETT_W_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
+    "id": "EETTW23",
+    "positionPriority": [
+      "EETT_W_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
+    "id": "EETTW31",
+    "positionPriority": [
+      "EETT_W_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
+    "id": "EETTW32",
+    "positionPriority": [
+      "EETT_W_CTR",
+      "EETT_CTR"
+    ]
+  },
+  {
     "id": "ENANTA",
     "positionPriority": [
       "ENBD_25_CTR",
