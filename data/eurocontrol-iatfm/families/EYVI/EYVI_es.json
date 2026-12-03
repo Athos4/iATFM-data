@@ -1,10 +1,16 @@
 [
   {
     "id": "EYVIFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EYVI_APP",
+      "EYVL_CTR"
+    ]
   },
   {
     "id": "EYVITA",
-    "positionPriority": []
+    "positionPriority": [
+      "EYVI_APP",
+      "EYVL_CTR"
+    ]
   }
 ]
