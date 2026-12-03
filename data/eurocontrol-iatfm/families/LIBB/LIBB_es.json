@@ -21,71 +21,115 @@
   },
   {
     "id": "LIBBCS0",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIBBCS1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIBBCS2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIBBCS3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIBBCS4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR",
+      "LIBB_EU_CTR"
+    ]
   },
   {
     "id": "LIBBCS5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR",
+      "LIBB_EU_CTR"
+    ]
   },
   {
     "id": "LIBBCS6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR",
+      "LIBB_EU_CTR"
+    ]
   },
   {
     "id": "LIBBCS7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR",
+      "LIBB_EU_CTR"
+    ]
   },
   {
     "id": "LIBBCS8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR",
+      "LIBB_EU_CTR"
+    ]
   },
   {
     "id": "LIBBES1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIBBES2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIBBES3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIBBES4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR",
+      "LIBB_EU_CTR"
+    ]
   },
   {
     "id": "LIBBES5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR",
+      "LIBB_EU_CTR"
+    ]
   },
   {
     "id": "LIBBES6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR",
+      "LIBB_EU_CTR"
+    ]
   },
   {
     "id": "LIBBES7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR",
+      "LIBB_EU_CTR"
+    ]
   },
   {
     "id": "LIBBES8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR",
+      "LIBB_EU_CTR"
+    ]
   },
   {
     "id": "LIBDCR",
