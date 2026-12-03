@@ -144,6 +144,7 @@
     "id": "EDUUERL14",
     "positionPriority": [
       "EDUU_SAL_CTR",
+      "EDUU_HS_CTR",
       "EDUU_SI_CTR",
       "EDUU_WI_CTR",
       "EDUU_CTR",
@@ -155,6 +156,7 @@
     "id": "EDUUERL24",
     "positionPriority": [
       "EDUU_SAL_CTR",
+      "EDUU_HS_CTR",
       "EDUU_SI_CTR",
       "EDUU_WI_CTR",
       "EDUU_CTR",
@@ -166,6 +168,7 @@
     "id": "EDUUERL34",
     "positionPriority": [
       "EDUU_SAL_CTR",
+      "EDUU_HS_CTR",
       "EDUU_SI_CTR",
       "EDUU_WI_CTR",
       "EDUU_CTR",
@@ -177,6 +180,7 @@
     "id": "EDUUERL44",
     "positionPriority": [
       "EDUU_SAL_CTR",
+      "EDUU_HS_CTR",
       "EDUU_SI_CTR",
       "EDUU_WI_CTR",
       "EDUU_CTR",
@@ -380,6 +384,7 @@
     "id": "EDUUSAL12",
     "positionPriority": [
       "EDUU_SAL_CTR",
+      "EDUU_HS_CTR",
       "EDUU_SI_CTR",
       "EDUU_WI_CTR",
       "EDUU_CTR",
@@ -391,6 +396,7 @@
     "id": "EDUUSAL22",
     "positionPriority": [
       "EDUU_SAL_CTR",
+      "EDUU_HS_CTR",
       "EDUU_SI_CTR",
       "EDUU_WI_CTR",
       "EDUU_CTR",
@@ -438,6 +444,7 @@
     "id": "EDUUSPE12",
     "positionPriority": [
       "EDUU_SAL_CTR",
+      "EDUU_HS_CTR",
       "EDUU_SI_CTR",
       "EDUU_WI_CTR",
       "EDUU_CTR",
@@ -449,6 +456,7 @@
     "id": "EDUUSPE22",
     "positionPriority": [
       "EDUU_SAL_CTR",
+      "EDUU_HS_CTR",
       "EDUU_SI_CTR",
       "EDUU_WI_CTR",
       "EDUU_CTR",
