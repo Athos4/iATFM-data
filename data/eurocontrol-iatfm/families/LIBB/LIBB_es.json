@@ -1,27 +1,14 @@
 [
   {
     "id": "LIBACR",
-    "positionPriority": []
-  },
-  {
-    "id": "LIBBCRAY3",
-    "positionPriority": []
-  },
-  {
-    "id": "LIBBCRAY4",
-    "positionPriority": []
-  },
-  {
-    "id": "LIBBCRAY5",
-    "positionPriority": []
-  },
-  {
-    "id": "LIBBCRAYE",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBA_APP"
+    ]
   },
   {
     "id": "LIBBCS0",
     "positionPriority": [
+      "LIBD_CS0_APP",
       "LIBB_ES_CTR"
     ]
   },
@@ -133,22 +120,39 @@
   },
   {
     "id": "LIBDCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBD_TWR",
+      "LIBD_CS0_APP",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIBGCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBG_TWR",
+      "LIBG_APP",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIBNCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBN_APP",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIBPCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBP_APP",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIBVCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBV_APP",
+      "LIBB_ES_CTR"
+    ]
   }
 ]
