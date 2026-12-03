@@ -1,53 +1,42 @@
 [
   {
-    "id": "LSAG195A",
-    "positionPriority": []
-  },
-  {
-    "id": "LSAG195B",
-    "positionPriority": []
-  },
-  {
     "id": "LSAGE",
     "positionPriority": [
       "LSAG_INE_CTR",
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
     "id": "LSAGFIS",
     "positionPriority": [
       "LSAG_INE_CTR",
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
     "id": "LSAGL1",
     "positionPriority": [
       "LSAG_L1_CTR",
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
-  },
-  {
-    "id": "LSAGL12N",
-    "positionPriority": []
-  },
-  {
-    "id": "LSAGL12R",
-    "positionPriority": []
   },
   {
     "id": "LSAGL2",
     "positionPriority": [
       "LSAG_L1_CTR",
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
     "id": "LSAGL3",
     "positionPriority": [
       "LSAG_L1_CTR",
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
@@ -55,7 +44,8 @@
     "positionPriority": [
       "LSAG_L4_CTR",
       "LSAG_L1_CTR",
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
@@ -63,7 +53,8 @@
     "positionPriority": [
       "LSAG_L4_CTR",
       "LSAG_L1_CTR",
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
@@ -71,7 +62,8 @@
     "positionPriority": [
       "LSAG_L4_CTR",
       "LSAG_L1_CTR",
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
@@ -79,41 +71,33 @@
     "positionPriority": [
       "LSAG_L4_CTR",
       "LSAG_L1_CTR",
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
     "id": "LSAGN",
     "positionPriority": [
       "LSAG_INN_CTR",
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
     "id": "LSAGS",
     "positionPriority": [
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
-    "id": "LSAGSTAT",
-    "positionPriority": []
-  },
-  {
-    "id": "LSAGTOTAL",
-    "positionPriority": []
-  },
-  {
-    "id": "LSAGTSAW",
-    "positionPriority": []
-  },
-  {
-    "id": "LSAGXS",
-    "positionPriority": []
-  },
-  {
     "id": "LSGCCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LSGS_TWR",
+      "LSAG_INE_CTR",
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
+    ]
   },
   {
     "id": "LSGGMID",
@@ -131,17 +115,29 @@
   },
   {
     "id": "LSGSCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LSGS_TWR",
+      "LSGS_APP",
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
+    ]
   },
   {
     "id": "LSGSTA",
     "positionPriority": [
       "LSGS_APP",
-      "LSAG_INS_CTR"
+      "LSAG_INS_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
     "id": "LSZBTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LSZB_APP",
+      "LSAZ_W_CTR",
+      "LSAZ_N_CTR",
+      "LSAZ_S_CTR",
+      "LSAS_LM1_CTR"
+    ]
   }
 ]
