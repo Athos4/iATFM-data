@@ -17,14 +17,12 @@
   {
     "id": "LSAZEDNY",
     "positionPriority": [
+      "LSZH_A_APP",
+      "LSZH_WA_APP",
       "LSAZ_E_CTR",
       "LSAZ_S_CTR",
       "LSAS_LM1_CTR"
     ]
-  },
-  {
-    "id": "LSAZEDNYX",
-    "positionPriority": []
   },
   {
     "id": "LSAZESL",
@@ -41,10 +39,6 @@
       "LSAZ_S_CTR",
       "LSAS_LM1_CTR"
     ]
-  },
-  {
-    "id": "LSAZM1ZS",
-    "positionPriority": []
   },
   {
     "id": "LSAZM2",
@@ -130,30 +124,46 @@
   },
   {
     "id": "LSZACR",
-    "positionPriority": []
+    "positionPriority": [
+      "LSZA_TWR",
+      "LSAZ_S_CTR"
+    ]
   },
   {
     "id": "LSZHAPE",
     "positionPriority": [
       "LSZH_E_APP",
-      "LSZH_W_APP"
+      "LSZH_W_APP",
+      "LSZH_WA_APP",
+      "LSAZ_S_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
     "id": "LSZHAPW",
     "positionPriority": [
-      "LSZH_W_APP"
+      "LSZH_W_APP",
+      "LSZH_WA_APP",
+      "LSAZ_S_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
     "id": "LSZHDEP",
     "positionPriority": [
       "LSZH_DEP",
-      "LSZH_W_APP"
+      "LSZH_W_APP",
+      "LSZH_WA_APP",
+      "LSAZ_S_CTR",
+      "LSAS_LM1_CTR"
     ]
   },
   {
     "id": "LSZLTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LSZL_TWR",
+      "LSAZ_S_CTR",
+      "LSAS_LM1_CTR"
+    ]
   }
 ]
