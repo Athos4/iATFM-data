@@ -331,7 +331,10 @@
   },
   {
     "id": "EGTTBCNFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_WR_FSS",
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTBIG",
@@ -345,11 +348,16 @@
   },
   {
     "id": "EGTTBIGFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTBLEFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_WR_FSS",
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTBNN",
@@ -362,14 +370,18 @@
     "id": "EGTTBRSFIA",
     "positionPriority": [
       "EGTT_W_CTR",
-      "EGTT_CTR"
+      "EGTT_CTR",
+      "EGTT_WR_FSS",
+      "EGTT_FSS"
     ]
   },
   {
     "id": "EGTTBRSFIB",
     "positionPriority": [
       "EGTT_W_CTR",
-      "EGTT_CTR"
+      "EGTT_CTR",
+      "EGTT_WR_FSS",
+      "EGTT_FSS"
     ]
   },
   {
@@ -381,7 +393,9 @@
   },
   {
     "id": "EGTTCLNFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTCONSC",
@@ -416,7 +430,9 @@
   },
   {
     "id": "EGTTDLDFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTDTS",
@@ -427,7 +443,9 @@
   },
   {
     "id": "EGTTDTYFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTEGPXAL",
@@ -449,7 +467,9 @@
   },
   {
     "id": "EGTTHRNFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTJAC",
@@ -474,7 +494,9 @@
   },
   {
     "id": "EGTTLAMFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTLOR",
@@ -488,15 +510,21 @@
   },
   {
     "id": "EGTTLORFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTMIDFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTNORFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTNWD",
@@ -520,7 +548,9 @@
   },
   {
     "id": "EGTTPBIFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTRED",
@@ -550,7 +580,10 @@
   },
   {
     "id": "EGTTSTUFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_WR_FSS",
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTSWD",
@@ -607,7 +640,9 @@
   },
   {
     "id": "EGTTWHRFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   },
   {
     "id": "EGTTWIL",
@@ -621,6 +656,8 @@
   },
   {
     "id": "EGTTWILFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EGTT_FSS"
+    ]
   }
 ]
