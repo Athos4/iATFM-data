@@ -1,22 +1,39 @@
 [
   {
     "id": "EVLATA",
-    "positionPriority": []
+    "positionPriority": [
+      "EVLA_APP",
+      "EVRR_W_CTR",
+      "EVRR_CTR"
+    ]
   },
   {
     "id": "EVRRAPP",
-    "positionPriority": []
+    "positionPriority": [
+      "EVRA_APP",
+      "EVRR_E_CTR",
+      "EVRR_CTR"
+    ]
   },
   {
     "id": "EVRRES",
-    "positionPriority": []
+    "positionPriority": [
+      "EVRR_E_CTR",
+      "EVRR_CTR"
+    ]
   },
   {
     "id": "EVRRNS",
-    "positionPriority": []
+    "positionPriority": [
+      "EVRR_W_CTR",
+      "EVRR_CTR"
+    ]
   },
   {
     "id": "EVRRSS",
-    "positionPriority": []
+    "positionPriority": [
+      "EVRR_W_CTR",
+      "EVRR_CTR"
+    ]
   }
 ]
