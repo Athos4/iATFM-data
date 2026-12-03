@@ -1,270 +1,470 @@
 [
   {
     "id": "LIPACR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPA_APP",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPECR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPE_W_APP",
+      "LIPP_SW1_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCE0",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPQ_CE0_APP",
+      "LIPZ_SC0_APP",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCE1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCE2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCE3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCE4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCE5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCE6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCE7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCE8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCW1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCW2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCW3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCW4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCW5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCW6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCW7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPCW8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNE1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNE2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNE3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNE4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNE5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNE6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNE7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNE8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNW1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNW2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNW3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNW4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNW5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNW6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNW7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPNW8",
-    "positionPriority": []
-  },
-  {
-    "id": "LIPPR21",
-    "positionPriority": []
-  },
-  {
-    "id": "LIPPR26",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_NE3_CTR",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPPSD1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSD2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSD3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSD4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSD5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSD6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSD7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSD8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSE0",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPZ_SE0_APP",
+      "LIPZ_SC0_APP",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSE1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSE2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSE3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSE4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSE5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSE6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSE7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSE8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSW1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSW2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSW3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSW4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSW5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSW6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSW7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPPSW8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPP_SD5_CTR",
+      "LIPP_NE3_CTR",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPQCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPQ_TWR",
+      "LIPQ_CE0_APP",
+      "LIPP_CE1_CTR"
+    ]
   },
   {
     "id": "LIPSCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPS_TWR",
+      "LIPS_G_APP",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPXCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPX_TWR",
+      "LIPX_ES0_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIPYCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPY_APP",
+      "LIPP_SW1_CTR"
+    ]
   },
   {
     "id": "LIPZCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIPZ_TWR",
+      "LIPZ_SE0_APP",
+      "LIPZ_SC0_APP",
+      "LIPP_SW1_CTR"
+    ]
   }
 ]
