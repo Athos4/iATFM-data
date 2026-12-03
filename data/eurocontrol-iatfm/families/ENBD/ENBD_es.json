@@ -1,51 +1,100 @@
 [
   {
     "id": "ENANTA",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_25_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENATTA",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_26_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENBD18",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_18_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENBD19",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_18_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENBD23",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_24_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENBD24",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_24_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENBD25",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_25_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENBD26",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_26_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENBD27",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_24_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENBDH",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_HL_CTR",
+      "ENBD_24_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENBDHA",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_26_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENBDL",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBD_25_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
   },
   {
     "id": "ENBDON",
