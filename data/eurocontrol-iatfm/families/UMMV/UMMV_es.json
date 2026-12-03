@@ -1,38 +1,71 @@
 [
   {
     "id": "UMMVS1",
-    "positionPriority": []
+    "positionPriority": [
+      "UMMV_S_CTR",
+      "UMMV_CTR"
+    ]
   },
   {
     "id": "UMMVS2",
-    "positionPriority": []
+    "positionPriority": [
+      "UMMV_W_CTR",
+      "UMMV_CTR"
+    ]
   },
   {
     "id": "UMMVS3",
-    "positionPriority": []
+    "positionPriority": [
+      "UMMV_N_CTR",
+      "UMMV_CTR"
+    ]
   },
   {
     "id": "UMMVS4",
-    "positionPriority": []
+    "positionPriority": [
+      "UMMV_U_CTR",
+      "UMMV_N_CTR",
+      "UMMV_CTR"
+    ]
   },
   {
     "id": "UMMVS5",
-    "positionPriority": []
+    "positionPriority": [
+      "UMMV_U_CTR",
+      "UMMV_W_CTR",
+      "UMMV_CTR"
+    ]
   },
   {
     "id": "UMMVS6",
-    "positionPriority": []
+    "positionPriority": [
+      "UMMV_U_CTR",
+      "UMMV_N_CTR",
+      "UMMV_CTR"
+    ]
   },
   {
     "id": "UMMVS7",
-    "positionPriority": []
+    "positionPriority": [
+      "UMMV_U_CTR",
+      "UMMV_W_CTR",
+      "UMMV_CTR"
+    ]
   },
   {
     "id": "UMMVS8",
-    "positionPriority": []
+    "positionPriority": [
+      "UMMV_U_CTR",
+      "UMMV_S_CTR",
+      "UMMV_CTR"
+    ]
   },
   {
     "id": "UMMVS9",
-    "positionPriority": []
+    "positionPriority": [
+      "UMMV_U_CTR",
+      "UMMV_S_CTR",
+      "UMMV_CTR"
+    ]
   }
 ]
