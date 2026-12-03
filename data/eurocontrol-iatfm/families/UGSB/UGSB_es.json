@@ -5,18 +5,30 @@
   },
   {
     "id": "UGSBTC1",
-    "positionPriority": []
+    "positionPriority": [
+      "UGSB_APP",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGSBTC2",
-    "positionPriority": []
+    "positionPriority": [
+      "UGSB_APP",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGSBTC3",
-    "positionPriority": []
+    "positionPriority": [
+      "UGSB_APP",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGSBTC4",
-    "positionPriority": []
+    "positionPriority": [
+      "UGSB_APP",
+      "UGGG_CTR"
+    ]
   }
 ]

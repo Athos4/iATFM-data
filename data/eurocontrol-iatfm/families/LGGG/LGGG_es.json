@@ -9,7 +9,9 @@
   },
   {
     "id": "LGAVTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LGAV_APP"
+    ]
   },
   {
     "id": "LGGGAL1",
@@ -17,55 +19,81 @@
   },
   {
     "id": "LGGGKAVL",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGKAVU",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGKFNL",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGKFNU",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGKRKL",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGKRKU",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGMILL",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGMILU",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGPLH",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGRDSL",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGRDSU",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGSITL",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGGGSITU",
-    "positionPriority": []
+    "positionPriority": [
+      "LGGG_CTR"
+    ]
   },
   {
     "id": "LGIRTA",

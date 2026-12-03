@@ -1,7 +1,10 @@
 [
   {
     "id": "EKCHTA",
-    "positionPriority": []
+    "positionPriority": [
+      "EKCH_APP",
+      "EKDK_CTR"
+    ]
   },
   {
     "id": "EKDKA",

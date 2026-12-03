@@ -1,7 +1,10 @@
 [
   {
     "id": "BIKFTA",
-    "positionPriority": []
+    "positionPriority": [
+      "BIKF_APP",
+      "BIRD_CTR"
+    ]
   },
   {
     "id": "BIRD6130",
@@ -33,7 +36,10 @@
   },
   {
     "id": "BIRDES",
-    "positionPriority": []
+    "positionPriority": [
+      "BIRD_E_CTR",
+      "BIRD_CTR"
+    ]
   },
   {
     "id": "BIRDFAXI",
@@ -73,7 +79,10 @@
   },
   {
     "id": "BIRDNO",
-    "positionPriority": []
+    "positionPriority": [
+      "BIRD_N_CTR",
+      "BIRD_CTR"
+    ]
   },
   {
     "id": "BIRDS300B",
@@ -117,7 +126,10 @@
   },
   {
     "id": "BIRDSS",
-    "positionPriority": []
+    "positionPriority": [
+      "BIRD_S_CTR",
+      "BIRD_CTR"
+    ]
   },
   {
     "id": "BIRDSSBDY",
@@ -173,10 +185,16 @@
   },
   {
     "id": "BIRDWE",
-    "positionPriority": []
+    "positionPriority": [
+      "BIRD_W_CTR",
+      "BIRD_CTR"
+    ]
   },
   {
     "id": "BIRKTA",
-    "positionPriority": []
+    "positionPriority": [
+      "BIRK_APP",
+      "BIRD_CTR"
+    ]
   }
 ]

@@ -1,7 +1,9 @@
 [
   {
     "id": "LYBALE",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBALIWX",
@@ -9,15 +11,21 @@
   },
   {
     "id": "LYBALN",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBALW1",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBALW2",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBAM02",
@@ -81,55 +89,82 @@
   },
   {
     "id": "LYBATE",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBATN",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBATW1",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBATW2",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBAUE",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBAUN",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBAUW1",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBAUW2",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBAXE",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBAXN",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBAXW1",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBAXW2",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBETA",
-    "positionPriority": []
+    "positionPriority": [
+      "LYBE_APP",
+      "LYBA_CTR"
+    ]
   },
   {
     "id": "LYBTTA",

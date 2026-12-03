@@ -1,7 +1,11 @@
 [
   {
     "id": "EHEHCR",
-    "positionPriority": []
+    "positionPriority": [
+      "EHEH_APP",
+      "EHMC_L2_CTR",
+      "EHMC_CTR"
+    ]
   },
   {
     "id": "EHMCEHEHTA",

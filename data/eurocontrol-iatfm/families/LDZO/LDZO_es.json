@@ -1,27 +1,43 @@
 [
   {
     "id": "LDDUTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LDDU_APP",
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDOSTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LDOS_APP"
+    ]
   },
   {
     "id": "LDPLTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LDPL_APP",
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDSPTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LDSP_APP",
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZATA",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZA_APP"
+    ]
   },
   {
     "id": "LDZDTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZD_APP",
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOAMCHN",
@@ -41,19 +57,27 @@
   },
   {
     "id": "LDZOHC36",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOHC37",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOHN36",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOHN37",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOHNE",
@@ -65,11 +89,15 @@
   },
   {
     "id": "LDZOHS36",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOHS37",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOHULNE",
@@ -81,15 +109,21 @@
   },
   {
     "id": "LDZOHW36",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOHW37",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOLC",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOLIWX",
@@ -97,15 +131,21 @@
   },
   {
     "id": "LDZOLN",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOLS",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOLW",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZONE",
@@ -117,7 +157,9 @@
   },
   {
     "id": "LDZOTC",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOTHNE",
@@ -129,7 +171,9 @@
   },
   {
     "id": "LDZOTN",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOTOT",
@@ -137,15 +181,21 @@
   },
   {
     "id": "LDZOTS",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOTW",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOUC",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOULNE",
@@ -157,14 +207,20 @@
   },
   {
     "id": "LDZOUN",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOUS",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   },
   {
     "id": "LDZOUW",
-    "positionPriority": []
+    "positionPriority": [
+      "LDZO_CTR"
+    ]
   }
 ]

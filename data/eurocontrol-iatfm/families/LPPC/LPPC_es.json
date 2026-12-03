@@ -17,15 +17,21 @@
   },
   {
     "id": "LPPCCEL",
-    "positionPriority": []
+    "positionPriority": [
+      "LPPC_CTR"
+    ]
   },
   {
     "id": "LPPCCEM",
-    "positionPriority": []
+    "positionPriority": [
+      "LPPC_CTR"
+    ]
   },
   {
     "id": "LPPCCET",
-    "positionPriority": []
+    "positionPriority": [
+      "LPPC_CTR"
+    ]
   },
   {
     "id": "LPPCLMA",
@@ -33,15 +39,21 @@
   },
   {
     "id": "LPPCNOL",
-    "positionPriority": []
+    "positionPriority": [
+      "LPPC_CTR"
+    ]
   },
   {
     "id": "LPPCNOM",
-    "positionPriority": []
+    "positionPriority": [
+      "LPPC_CTR"
+    ]
   },
   {
     "id": "LPPCNOT",
-    "positionPriority": []
+    "positionPriority": [
+      "LPPC_CTR"
+    ]
   },
   {
     "id": "LPPCS34565",
@@ -49,7 +61,9 @@
   },
   {
     "id": "LPPCSOL345",
-    "positionPriority": []
+    "positionPriority": [
+      "LPPC_CTR"
+    ]
   },
   {
     "id": "LPPCSOU365",

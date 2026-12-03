@@ -1,38 +1,56 @@
 [
   {
     "id": "UDDD315325",
-    "positionPriority": []
+    "positionPriority": [
+      "UDDD_CTR"
+    ]
   },
   {
     "id": "UDDD325335",
-    "positionPriority": []
+    "positionPriority": [
+      "UDDD_CTR"
+    ]
   },
   {
     "id": "UDDD335345",
-    "positionPriority": []
+    "positionPriority": [
+      "UDDD_CTR"
+    ]
   },
   {
     "id": "UDDD345355",
-    "positionPriority": []
+    "positionPriority": [
+      "UDDD_CTR"
+    ]
   },
   {
     "id": "UDDD355365",
-    "positionPriority": []
+    "positionPriority": [
+      "UDDD_CTR"
+    ]
   },
   {
     "id": "UDDD365375",
-    "positionPriority": []
+    "positionPriority": [
+      "UDDD_CTR"
+    ]
   },
   {
     "id": "UDDD375385",
-    "positionPriority": []
+    "positionPriority": [
+      "UDDD_CTR"
+    ]
   },
   {
     "id": "UDDD385660",
-    "positionPriority": []
+    "positionPriority": [
+      "UDDD_CTR"
+    ]
   },
   {
     "id": "UDDDGND315",
-    "positionPriority": []
+    "positionPriority": [
+      "UDDD_CTR"
+    ]
   }
 ]

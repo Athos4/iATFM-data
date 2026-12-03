@@ -1,46 +1,72 @@
 [
   {
     "id": "UBBA5ELS",
-    "positionPriority": []
+    "positionPriority": [
+      "UBBA_CTR"
+    ]
   },
   {
     "id": "UBBA5WLS",
-    "positionPriority": []
+    "positionPriority": [
+      "UBBA_CTR"
+    ]
   },
   {
     "id": "UBBA6EUS",
-    "positionPriority": []
+    "positionPriority": [
+      "UBBA_CTR"
+    ]
   },
   {
     "id": "UBBA6WUS",
-    "positionPriority": []
+    "positionPriority": [
+      "UBBA_CTR"
+    ]
   },
   {
     "id": "UBBAEMD",
-    "positionPriority": []
+    "positionPriority": [
+      "UBBA_CTR"
+    ]
   },
   {
     "id": "UBBASS",
-    "positionPriority": []
+    "positionPriority": [
+      "UBBA_CTR"
+    ]
   },
   {
     "id": "UBBAWMD",
-    "positionPriority": []
+    "positionPriority": [
+      "UBBA_CTR"
+    ]
   },
   {
     "id": "UBBBTA",
-    "positionPriority": []
+    "positionPriority": [
+      "UBBB_APP",
+      "UBBA_CTR"
+    ]
   },
   {
     "id": "UBBFTA",
-    "positionPriority": []
+    "positionPriority": [
+      "UBBF_APP",
+      "UBBA_CTR"
+    ]
   },
   {
     "id": "UBBGTA",
-    "positionPriority": []
+    "positionPriority": [
+      "UBBG_APP",
+      "UBBA_CTR"
+    ]
   },
   {
     "id": "UBBNTA",
-    "positionPriority": []
+    "positionPriority": [
+      "UBBN_APP",
+      "UBBA_CTR"
+    ]
   }
 ]

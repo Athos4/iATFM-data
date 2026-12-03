@@ -1,11 +1,17 @@
 [
   {
     "id": "EBBUEHS",
-    "positionPriority": []
+    "positionPriority": [
+      "EBBU_E_CTR",
+      "EBBU_CTR"
+    ]
   },
   {
     "id": "EBBUELS",
-    "positionPriority": []
+    "positionPriority": [
+      "EBBU_E_CTR",
+      "EBBU_CTR"
+    ]
   },
   {
     "id": "EBBUFIS",
@@ -25,10 +31,16 @@
   },
   {
     "id": "EBBUWHS",
-    "positionPriority": []
+    "positionPriority": [
+      "EBBU_W_CTR",
+      "EBBU_CTR"
+    ]
   },
   {
     "id": "EBBUWLS",
-    "positionPriority": []
+    "positionPriority": [
+      "EBBU_W_CTR",
+      "EBBU_CTR"
+    ]
   }
 ]

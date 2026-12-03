@@ -1,43 +1,63 @@
 [
   {
     "id": "LHBPTMAE",
-    "positionPriority": []
+    "positionPriority": [
+      "LHBP_APP"
+    ]
   },
   {
     "id": "LHBPTMAW",
-    "positionPriority": []
+    "positionPriority": [
+      "LHBP_APP"
+    ]
   },
   {
     "id": "LHCCE02",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCE3",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCE4",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCE5",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCE6",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCE7",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCE8",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCE9",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCFIC",
@@ -49,114 +69,170 @@
   },
   {
     "id": "LHCCN02",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCN3",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCN4",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCN5",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCN6",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCN7",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCN8",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCN9",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCS0",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCS1",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCS2",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCS3",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCS4",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCS5",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCS6",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCS7",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCS8",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCS9",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCW0",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCW1",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCW2",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCW3",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCW4",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCW5",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCW6",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCW7",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCW8",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   },
   {
     "id": "LHCCW9",
-    "positionPriority": []
+    "positionPriority": [
+      "LHCC_CTR"
+    ]
   }
 ]

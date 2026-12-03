@@ -1,42 +1,72 @@
 [
   {
     "id": "UGGGE34555",
-    "positionPriority": []
+    "positionPriority": [
+      "UGGG_E_CTR",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGGGE35565",
-    "positionPriority": []
+    "positionPriority": [
+      "UGGG_E_CTR",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGGGE36575",
-    "positionPriority": []
+    "positionPriority": [
+      "UGGG_E_CTR",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGGGEL345",
-    "positionPriority": []
+    "positionPriority": [
+      "UGGG_E_CTR",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGGGEU375",
-    "positionPriority": []
+    "positionPriority": [
+      "UGGG_E_CTR",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGGGW34555",
-    "positionPriority": []
+    "positionPriority": [
+      "UGGG_W_CTR",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGGGW35565",
-    "positionPriority": []
+    "positionPriority": [
+      "UGGG_W_CTR",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGGGW36575",
-    "positionPriority": []
+    "positionPriority": [
+      "UGGG_W_CTR",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGGGWL345",
-    "positionPriority": []
+    "positionPriority": [
+      "UGGG_W_CTR",
+      "UGGG_CTR"
+    ]
   },
   {
     "id": "UGGGWU375",
-    "positionPriority": []
+    "positionPriority": [
+      "UGGG_W_CTR",
+      "UGGG_CTR"
+    ]
   }
 ]

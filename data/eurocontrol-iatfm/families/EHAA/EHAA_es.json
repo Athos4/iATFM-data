@@ -1,7 +1,9 @@
 [
   {
     "id": "EHAACOD",
-    "positionPriority": []
+    "positionPriority": [
+      "EHAA_CTR"
+    ]
   },
   {
     "id": "EHAAFIS",

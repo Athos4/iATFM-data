@@ -1,83 +1,123 @@
 [
   {
     "id": "LZBBC0",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBC1",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBC28",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBC3",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBC4",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBC5",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBC6",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBC7",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBC8",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBC99",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBE0",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBE1",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBE28",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBE3",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBE4",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBE5",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBE6",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBE7",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBE8",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBE99",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBEX",
@@ -109,43 +149,63 @@
   },
   {
     "id": "LZBBW0",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBW1",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBW28",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBW3",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBW4",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBW5",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBW6",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBW7",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBW8",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZBBW99",
-    "positionPriority": []
+    "positionPriority": [
+      "LZBB_CTR"
+    ]
   },
   {
     "id": "LZIBU",
@@ -153,7 +213,9 @@
   },
   {
     "id": "LZKZTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LZKZ_APP"
+    ]
   },
   {
     "id": "LZMCTA",

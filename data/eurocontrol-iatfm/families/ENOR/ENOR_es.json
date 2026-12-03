@@ -203,19 +203,31 @@
   },
   {
     "id": "ENBOTA",
-    "positionPriority": []
+    "positionPriority": [
+      "ENBO_APP",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENCNTA",
-    "positionPriority": []
+    "positionPriority": [
+      "ENCN_APP",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENDUTA",
-    "positionPriority": []
+    "positionPriority": [
+      "ENDU_APP",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENEVTA",
-    "positionPriority": []
+    "positionPriority": [
+      "ENEV_APP",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENFLTIA",
@@ -223,7 +235,10 @@
   },
   {
     "id": "ENGMCR",
-    "positionPriority": []
+    "positionPriority": [
+      "ENGM_APP",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENJATZ",
@@ -231,11 +246,17 @@
   },
   {
     "id": "ENKRTA",
-    "positionPriority": []
+    "positionPriority": [
+      "ENKR_APP",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENKRTAWC",
-    "positionPriority": []
+    "positionPriority": [
+      "ENKR_APP",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENNATA",
@@ -251,11 +272,17 @@
   },
   {
     "id": "ENOS1",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS10",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS10T1",
@@ -275,31 +302,52 @@
   },
   {
     "id": "ENOS11",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS12",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS13",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS14",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS15",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS16",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS17",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS17L",
@@ -307,15 +355,26 @@
   },
   {
     "id": "ENOS2",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_2_CTR",
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS3",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_3_CTR",
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS4",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS4T3A",
@@ -323,7 +382,11 @@
   },
   {
     "id": "ENOS5",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_5_CTR",
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS5T3A",
@@ -331,11 +394,18 @@
   },
   {
     "id": "ENOS6",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS7",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_7_CTR",
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS8CT4",
@@ -343,11 +413,17 @@
   },
   {
     "id": "ENOS8H",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS8L",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS8NT",
@@ -387,7 +463,10 @@
   },
   {
     "id": "ENOS9",
-    "positionPriority": []
+    "positionPriority": [
+      "ENOS_CTR",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENOS9T1",
@@ -447,10 +526,16 @@
   },
   {
     "id": "ENTCTA",
-    "positionPriority": []
+    "positionPriority": [
+      "ENTC_APP",
+      "ENOR_CTR"
+    ]
   },
   {
     "id": "ENVATA",
-    "positionPriority": []
+    "positionPriority": [
+      "ENVA_APP",
+      "ENOR_CTR"
+    ]
   }
 ]

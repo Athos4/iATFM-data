@@ -21,571 +21,855 @@
   },
   {
     "id": "LBSRSA01",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSA02",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSA03",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSA12",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSA23",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSA34",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSA45",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSA56",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSA67",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSA78",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSA89",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSAU9",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB01",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB02",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB03",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB04",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB05",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB12",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB23",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB34",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB45",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB56",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB67",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB78",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSB89",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSBU9",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSC01",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSC02",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSC03",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSC12",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSC23",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSC34",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSC45",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSC56",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSC67",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSC78",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSC89",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSCU9",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD01",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD02",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD03",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD04",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD12",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD23",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD34",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD45",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD56",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD67",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD78",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSD89",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSDU9",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSE01",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSE02",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSE03",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSE12",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSE23",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSE34",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSE45",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSE56",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSE67",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSE78",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSE89",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSEU9",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF01",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF02",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF03",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF04",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF12",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF23",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF34",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF45",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF56",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF67",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF78",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSF89",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSFU9",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG01",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG02",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG03",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG04",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG12",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG23",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG34",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG45",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG56",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG67",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG78",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSG89",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRSGU9",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA01",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA02",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA03",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA04",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA05",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA06",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA12",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA23",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA34",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA45",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA56",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA67",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA78",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVA89",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVAU9",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVB01",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVB02",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVB12",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVB23",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVB34",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVB45",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVB56",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVB67",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVB78",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVB89",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVBU9",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC01",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC02",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC03",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC04",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC12",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC23",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC34",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC45",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC56",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC67",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC78",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVC89",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVCU9",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD01",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD02",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD03",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD04",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD05",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD12",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD23",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD34",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD45",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD56",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD67",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD78",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVD89",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBSRVDU9",
-    "positionPriority": []
+    "positionPriority": [
+      "LBSR_CTR"
+    ]
   },
   {
     "id": "LBWNTA",

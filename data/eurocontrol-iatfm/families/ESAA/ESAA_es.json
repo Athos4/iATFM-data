@@ -5,15 +5,24 @@
   },
   {
     "id": "ESDFTA",
-    "positionPriority": []
+    "positionPriority": [
+      "ESDF_APP",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESGGTE",
-    "positionPriority": []
+    "positionPriority": [
+      "ESGG_APP",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESGGTW",
-    "positionPriority": []
+    "positionPriority": [
+      "ESGG_APP",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESGJTA",
@@ -21,47 +30,80 @@
   },
   {
     "id": "ESIATA",
-    "positionPriority": []
+    "positionPriority": [
+      "ESIA_APP",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESIBTA",
-    "positionPriority": []
+    "positionPriority": [
+      "ESIB_APP",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMM2",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMM3",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMM4",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMM5",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMM6",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMM7",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMM8",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMM9",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMMK",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMMKC",
@@ -69,7 +111,10 @@
   },
   {
     "id": "ESMML",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMMLC",
@@ -77,11 +122,17 @@
   },
   {
     "id": "ESMMW",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMMY",
-    "positionPriority": []
+    "positionPriority": [
+      "ESMM_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESMQTA",
@@ -133,47 +184,80 @@
   },
   {
     "id": "ESOS1",
-    "positionPriority": []
+    "positionPriority": [
+      "ESOS_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESOS2",
-    "positionPriority": []
+    "positionPriority": [
+      "ESOS_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESOS3",
-    "positionPriority": []
+    "positionPriority": [
+      "ESOS_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESOS4",
-    "positionPriority": []
+    "positionPriority": [
+      "ESOS_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESOS6",
-    "positionPriority": []
+    "positionPriority": [
+      "ESOS_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESOS7",
-    "positionPriority": []
+    "positionPriority": [
+      "ESOS_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESOS8",
-    "positionPriority": []
+    "positionPriority": [
+      "ESOS_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESOS9",
-    "positionPriority": []
+    "positionPriority": [
+      "ESOS_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESOSF",
-    "positionPriority": []
+    "positionPriority": [
+      "ESOS_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESOSK",
-    "positionPriority": []
+    "positionPriority": [
+      "ESOS_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESOSN",
-    "positionPriority": []
+    "positionPriority": [
+      "ESOS_CTR",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESOWCR",
@@ -181,23 +265,41 @@
   },
   {
     "id": "ESPATA",
-    "positionPriority": []
+    "positionPriority": [
+      "ESPA_APP",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESSACR",
-    "positionPriority": []
+    "positionPriority": [
+      "ESSA_APP",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESSAE",
-    "positionPriority": []
+    "positionPriority": [
+      "ESSA_E_APP",
+      "ESSA_APP",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESSAS",
-    "positionPriority": []
+    "positionPriority": [
+      "ESSA_S_APP",
+      "ESSA_APP",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESSAW",
-    "positionPriority": []
+    "positionPriority": [
+      "ESSA_W_APP",
+      "ESSA_APP",
+      "ESAA_CTR"
+    ]
   },
   {
     "id": "ESSDCR",
@@ -209,6 +311,9 @@
   },
   {
     "id": "ESSVTA",
-    "positionPriority": []
+    "positionPriority": [
+      "ESSV_APP",
+      "ESAA_CTR"
+    ]
   }
 ]

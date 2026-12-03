@@ -1,55 +1,93 @@
 [
   {
     "id": "LTAA10L455",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S10_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA10LO45",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S10_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA10UP55",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S10_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA11L455",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S11_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA11LO45",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S11_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA11UP55",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S11_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA12L675",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S12_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA12LO65",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S12_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA12UP75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S12_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA13L675",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S13_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA13LO65",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S13_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA13UP75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S13_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA14L565",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA14LO45",
@@ -57,15 +95,21 @@
   },
   {
     "id": "LTAA14LO55",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA14UP65",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA15L565",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA15LO45",
@@ -73,7 +117,9 @@
   },
   {
     "id": "LTAA15LO55",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA15UP45",
@@ -81,299 +127,477 @@
   },
   {
     "id": "LTAA15UP65",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA16L675",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA16LO65",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA16UP75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA17L675",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA17LO65",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA17UP75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA18LO45",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA18M455",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA18M565",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA18M675",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA18UP75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA19LO45",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA19M455",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA19M565",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA19M675",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA19UP75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA1B2535",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S1_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA1B3545",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S1_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA1B4555",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S1_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA1B5565",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S1_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA1B6575",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S1_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA1BL25",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S1_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA20L25",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA20M235",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA20M345",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA20M455",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA20M565",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA20M675",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA20U75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA212535",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA213545",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA214555",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA215565",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA216575",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA21L25",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA21U75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA2M2535",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S2_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA2M3545",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S2_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA2M4555",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S2_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA2M5565",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S2_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA2M6575",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S2_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA3M2535",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S3_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA3M3545",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S3_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA3M4555",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S3_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA3M5565",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S3_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA3M6575",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S3_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA4M2535",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S4_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA4M3545",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S4_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA4M4555",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S4_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA4M5565",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S4_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA4M6575",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S4_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA5L2545",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S5_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA5LO25",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S5_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA5UP45",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S5_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA6L2545",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S6_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA6LO25",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S6_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA6UP45",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S6_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA7L2545",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA7LO25",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA7UP45",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA8L2545",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA8LO25",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA8UP45",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA9L2545",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S9_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA9LO25",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S9_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAA9UP45",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_S9_CTR",
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAAB1U75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAAW2L25",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAAW2U75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAAW3L25",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAAW3U75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAAW4L25",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTAAW4U75",
-    "positionPriority": []
+    "positionPriority": [
+      "LTAA_CTR"
+    ]
   },
   {
     "id": "LTACAPL",
