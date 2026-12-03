@@ -1,83 +1,129 @@
 [
   {
     "id": "LIMFCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMF_TWR",
+      "LIMF_WN0_APP",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMJCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMJ_TWR",
+      "LIMJ_WS0_APP",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMADE",
-    "positionPriority": []
+    "positionPriority": [
+      "LIME_ADE_APP",
+      "LIMC_ANE_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMANE1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMC_ANE_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMANN",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMC_ANE_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMANW",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMC_ANE_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMASW",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMC_ASW_APP",
+      "LIMC_ANE_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMCE1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMCE2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMCE3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMCE4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMCE5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMCE6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMCE7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMCE8",
-    "positionPriority": []
-  },
-  {
-    "id": "LIMMCTAETH",
-    "positionPriority": []
-  },
-  {
-    "id": "LIMMCTAETL",
-    "positionPriority": []
-  },
-  {
-    "id": "LIMMCTAWTH",
-    "positionPriority": []
-  },
-  {
-    "id": "LIMMCTAWTL",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMEE1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMX_ES0_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMEN2",
@@ -89,7 +135,9 @@
   {
     "id": "LIMMEN3",
     "positionPriority": [
+      "LIMM_ES5_CTR",
       "LIMM_ES2_CTR",
+      "LIMM_WS5_CTR",
       "LIMM_WS2_CTR"
     ]
   },
@@ -104,23 +152,47 @@
   },
   {
     "id": "LIMMEN5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_ES5_CTR",
+      "LIMM_ES2_CTR",
+      "LIMM_WS5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMEN6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_ES5_CTR",
+      "LIMM_ES2_CTR",
+      "LIMM_WS5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMEN7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_ES5_CTR",
+      "LIMM_ES2_CTR",
+      "LIMM_WS5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMEN8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_ES5_CTR",
+      "LIMM_ES2_CTR",
+      "LIMM_WS5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMES0",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMX_ES0_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMES1",
@@ -139,7 +211,9 @@
   {
     "id": "LIMMES3",
     "positionPriority": [
+      "LIMM_ES5_CTR",
       "LIMM_ES2_CTR",
+      "LIMM_WS5_CTR",
       "LIMM_WS2_CTR"
     ]
   },
@@ -154,35 +228,74 @@
   },
   {
     "id": "LIMMES5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_ES5_CTR",
+      "LIMM_ES2_CTR",
+      "LIMM_WS5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMES6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_ES5_CTR",
+      "LIMM_ES2_CTR",
+      "LIMM_WS5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMES7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_ES5_CTR",
+      "LIMM_ES2_CTR",
+      "LIMM_WS5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMES8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_ES5_CTR",
+      "LIMM_ES2_CTR",
+      "LIMM_WS5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMLAR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIML_LAR_APP",
+      "LIME_ADE_APP",
+      "LIMC_ANE_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMMAP",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMC_TWR",
+      "LIMC_ANE_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMMAR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMN_TWR",
+      "LIMC_ANE_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMWN0",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMF_WN0_APP",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMWN1",
@@ -199,6 +312,8 @@
   {
     "id": "LIMMWN3",
     "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
       "LIMM_WS2_CTR"
     ]
   },
@@ -212,23 +327,42 @@
   },
   {
     "id": "LIMMWN5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMWN6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMWN7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMWN8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMWS0",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMJ_WS0_APP",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMWS1",
@@ -245,12 +379,16 @@
   {
     "id": "LIMMWS3",
     "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
       "LIMM_WS2_CTR"
     ]
   },
   {
     "id": "LIMMWS4",
     "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
       "LIMM_WS2_CTR"
     ]
   },
@@ -264,18 +402,36 @@
   },
   {
     "id": "LIMMWS6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMWS7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMMWS8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIMM_WS5_CTR",
+      "LIMM_ES5_CTR",
+      "LIMM_WS2_CTR"
+    ]
   },
   {
     "id": "LIMSCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIML_LAR_APP",
+      "LIME_ADE_APP",
+      "LIMC_ANE_APP",
+      "LIMM_ES2_CTR",
+      "LIMM_WS2_CTR"
+    ]
   }
 ]
