@@ -87,7 +87,7 @@
       "families/EVRR/ACC/ACCEVRR/sectors/data.json",
       "families/EYVL/ACC/ACCEYVC/sectors/data.json",
       "families/GCCC/ACC/ACCGCCC/sectors/data.json",
-      "families/GMAC/ACC/ACCGMAC/sectors/data.json",
+      "families/GMMM/ACC/ACCGMAC/sectors/data.json",
       "families/GMMM/ACC/ACCGMMM/sectors/data.json",
       "families/GOOO/ACC/ACCGOOO/sectors/data.json",
       "families/GVSC/ACC/ACCGVSC/sectors/data.json",
@@ -285,7 +285,7 @@
       "families/EVRR/ACC/ACCEVRR/volumes/data.json",
       "families/EYVL/ACC/ACCEYVC/volumes/data.json",
       "families/GCCC/ACC/ACCGCCC/volumes/data.json",
-      "families/GMAC/ACC/ACCGMAC/volumes/data.json",
+      "families/GMMM/ACC/ACCGMAC/volumes/data.json",
       "families/GMMM/ACC/ACCGMMM/volumes/data.json",
       "families/GOOO/ACC/ACCGOOO/volumes/data.json",
       "families/GVSC/ACC/ACCGVSC/volumes/data.json",
@@ -483,7 +483,7 @@
       "families/EVRR/ACC/ACCEVRR/level-restrictions/data.json",
       "families/EYVL/ACC/ACCEYVC/level-restrictions/data.json",
       "families/GCCC/ACC/ACCGCCC/level-restrictions/data.json",
-      "families/GMAC/ACC/ACCGMAC/level-restrictions/data.json",
+      "families/GMMM/ACC/ACCGMAC/level-restrictions/data.json",
       "families/GMMM/ACC/ACCGMMM/level-restrictions/data.json",
       "families/GOOO/ACC/ACCGOOO/level-restrictions/data.json",
       "families/GVSC/ACC/ACCGVSC/level-restrictions/data.json",
@@ -681,7 +681,7 @@
       "families/EVRR/ACC/ACCEVRR/airport-groups/data.json",
       "families/EYVL/ACC/ACCEYVC/airport-groups/data.json",
       "families/GCCC/ACC/ACCGCCC/airport-groups/data.json",
-      "families/GMAC/ACC/ACCGMAC/airport-groups/data.json",
+      "families/GMMM/ACC/ACCGMAC/airport-groups/data.json",
       "families/GMMM/ACC/ACCGMMM/airport-groups/data.json",
       "families/GOOO/ACC/ACCGOOO/airport-groups/data.json",
       "families/GVSC/ACC/ACCGVSC/airport-groups/data.json",
@@ -851,7 +851,6 @@
       "families/EVRR/EVRR_es.json",
       "families/EYVL/EYVL_es.json",
       "families/GCCC/GCCC_es.json",
-      "families/GMAC/GMAC_es.json",
       "families/GMMM/GMMM_es.json",
       "families/GOOO/GOOO_es.json",
       "families/GVSC/GVSC_es.json",
@@ -2005,8 +2004,8 @@
     {
       "id": "ACCGMAC",
       "type": "ACC",
-      "family": "GMAC",
-      "path": "families/GMAC/ACC/ACCGMAC",
+      "family": "GMMM",
+      "path": "families/GMMM/ACC/ACCGMAC",
       "counts": {
         "sectors": 6,
         "volumes": 8,
@@ -2018,7 +2017,7 @@
       },
       "exportAvailable": true,
       "fmpCodes": [
-        "GMAC"
+        "GMMM"
       ],
       "fmpCodeSource": "acc-family"
     },
@@ -9032,9 +9031,10 @@
       ]
     },
     {
-      "icao": "GMAC",
+      "icao": "GMMM",
       "units": [
-        "ACCGMAC"
+        "ACCGMAC",
+        "ACCGMMM"
       ],
       "targetIds": [
         "GMACCRI",
@@ -9046,13 +9046,6 @@
         "GMACWSN",
         "GMACWSS"
       ]
-    },
-    {
-      "icao": "GMMM",
-      "units": [
-        "ACCGMMM"
-      ],
-      "targetIds": []
     },
     {
       "icao": "GOOO",
@@ -35596,10 +35589,10 @@
     "families/GCCC/ACC/ACCGCCC/volumes/data.json": "805cac5847004d1bce73356aa6a49e81f3adc857cc96ef68f3539c6e70cf8a4a",
     "families/GCCC/ACC/ACCGCCC/level-restrictions/data.json": "fa8d5518982092ed05113f18bf38a49ed95417be4755f36a560490c33dfd2022",
     "families/GCCC/ACC/ACCGCCC/airport-groups/data.json": "72f78bda0c7d0e891db9676d0c382032a51a4ad331ea59ba3fa0b8085b67cd5d",
-    "families/GMAC/ACC/ACCGMAC/sectors/data.json": "141387bb22bb3656e4d2e1f3772bc8ff4ef6e974b0bce3dbb77a90f775b01259",
-    "families/GMAC/ACC/ACCGMAC/volumes/data.json": "3eb0ab0e0014ec07fee2cb125792ccea2bf2e1d5a3a304e09cbf88d9845ba727",
-    "families/GMAC/ACC/ACCGMAC/level-restrictions/data.json": "fa8d5518982092ed05113f18bf38a49ed95417be4755f36a560490c33dfd2022",
-    "families/GMAC/ACC/ACCGMAC/airport-groups/data.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "families/GMMM/ACC/ACCGMAC/sectors/data.json": "141387bb22bb3656e4d2e1f3772bc8ff4ef6e974b0bce3dbb77a90f775b01259",
+    "families/GMMM/ACC/ACCGMAC/volumes/data.json": "3eb0ab0e0014ec07fee2cb125792ccea2bf2e1d5a3a304e09cbf88d9845ba727",
+    "families/GMMM/ACC/ACCGMAC/level-restrictions/data.json": "fa8d5518982092ed05113f18bf38a49ed95417be4755f36a560490c33dfd2022",
+    "families/GMMM/ACC/ACCGMAC/airport-groups/data.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
     "families/GMMM/ACC/ACCGMMM/sectors/data.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
     "families/GMMM/ACC/ACCGMMM/volumes/data.json": "fa8d5518982092ed05113f18bf38a49ed95417be4755f36a560490c33dfd2022",
     "families/GMMM/ACC/ACCGMMM/level-restrictions/data.json": "fa8d5518982092ed05113f18bf38a49ed95417be4755f36a560490c33dfd2022",

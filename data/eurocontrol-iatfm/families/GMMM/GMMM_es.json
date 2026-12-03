@@ -1,6 +1,29 @@
 [
   {
-    "id": "GMMNTA",
+    "id": "GMACOCN",
     "positionPriority": []
+  },
+  {
+    "id": "GMACOCS",
+    "positionPriority": []
+  },
+  {
+    "id": "GMACWSN",
+    "positionPriority": []
+  },
+  {
+    "id": "GMACWSS",
+    "positionPriority": []
+  },
+  {
+    "id": "GMADTA",
+    "positionPriority": []
+  },
+  {
+    "id": "GMMNTA",
+    "positionPriority": [
+      "GMMN_APP",
+      "GMMM_CTR"
+    ]
   }
 ]
