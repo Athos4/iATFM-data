@@ -1,23 +1,46 @@
 [
   {
     "id": "GMACOCN",
-    "positionPriority": []
+    "positionPriority": [
+      "GMMM_OCN_CTR",
+      "GMMM_OW_CTR",
+      "GMMM_O_CTR",
+      "GMMM_CTR"
+    ]
   },
   {
     "id": "GMACOCS",
-    "positionPriority": []
+    "positionPriority": [
+      "GMMM_OCS_CTR",
+      "GMMM_OW_CTR",
+      "GMMM_O_CTR",
+      "GMMM_CTR"
+    ]
   },
   {
     "id": "GMACWSN",
-    "positionPriority": []
+    "positionPriority": [
+      "GMMM_ONE_CTR",
+      "GMMM_OE_CTR",
+      "GMMM_O_CTR",
+      "GMMM_CTR"
+    ]
   },
   {
     "id": "GMACWSS",
-    "positionPriority": []
+    "positionPriority": [
+      "GMMM_OSE_CTR",
+      "GMMM_OE_CTR",
+      "GMMM_O_CTR",
+      "GMMM_CTR"
+    ]
   },
   {
     "id": "GMADTA",
-    "positionPriority": []
+    "positionPriority": [
+      "GMAD_APP",
+      "GMMM_CTR"
+    ]
   },
   {
     "id": "GMMNTA",
