@@ -2,91 +2,115 @@
   {
     "id": "LGMDKVL4M",
     "positionPriority": [
+      "LGMD_N_CTR",
+      "LGMD_E_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGMDKVL5M",
     "positionPriority": [
+      "LGMD_N_CTR",
+      "LGMD_E_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGMDKVLL",
     "positionPriority": [
+      "LGMD_N_CTR",
+      "LGMD_E_CTR",
       "LGMD_CTR"
     ]
   },
   {
-    "id": "LGMDKVLLN",
-    "positionPriority": []
-  },
-  {
-    "id": "LGMDKVLLS",
-    "positionPriority": []
-  },
-  {
     "id": "LGMDKVLU",
     "positionPriority": [
+      "LGMD_N_CTR",
+      "LGMD_E_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGMDLMO4M",
     "positionPriority": [
+      "LGMD_S_CTR",
+      "LGMD_E_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGMDLMO5M",
     "positionPriority": [
+      "LGMD_S_CTR",
+      "LGMD_E_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGMDLMOL",
     "positionPriority": [
+      "LGMD_S_CTR",
+      "LGMD_E_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGMDLMOU",
     "positionPriority": [
+      "LGMD_S_CTR",
+      "LGMD_E_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGMDSKPM",
     "positionPriority": [
+      "LGMD_S_CTR",
+      "LGMD_W_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGMDSKPU",
     "positionPriority": [
+      "LGMD_S_CTR",
+      "LGMD_W_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGMDTSLM",
     "positionPriority": [
+      "LGMD_N_CTR",
+      "LGMD_W_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGMDTSLU",
     "positionPriority": [
+      "LGMD_N_CTR",
+      "LGMD_W_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGMDWL",
     "positionPriority": [
+      "LGMD_N_CTR",
+      "LGMD_W_CTR",
       "LGMD_CTR"
     ]
   },
   {
     "id": "LGTSTA",
-    "positionPriority": []
+    "positionPriority": [
+      "LGTS_APP",
+      "LGMD_N_CTR",
+      "LGMD_W_CTR",
+      "LGMD_CTR"
+    
+    ]
   }
 ]
