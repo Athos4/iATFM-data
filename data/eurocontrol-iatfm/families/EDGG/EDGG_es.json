@@ -1,9 +1,5 @@
 [
   {
-    "id": "EDGGALL",
-    "positionPriority": []
-  },
-  {
     "id": "EDGGBAD",
     "positionPriority": [
       "EDGG_S_CTR",
@@ -206,6 +202,8 @@
   {
     "id": "EDGGPADH",
     "positionPriority": [
+      "EDDG_APP",
+      "EDDL_LG_APP",
       "EDGG_N_CTR",
       "EDGG_CTR"
     ]
@@ -213,6 +211,8 @@
   {
     "id": "EDGGPADL",
     "positionPriority": [
+      "EDDG_APP",
+      "EDDL_LG_APP",
       "EDGG_N_CTR",
       "EDGG_CTR"
     ]
@@ -231,10 +231,6 @@
       "EDGG_S_CTR",
       "EDGG_CTR"
     ]
-  },
-  {
-    "id": "EDGGR205",
-    "positionPriority": []
   },
   {
     "id": "EDGGREU",
