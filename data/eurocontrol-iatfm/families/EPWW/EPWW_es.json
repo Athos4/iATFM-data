@@ -1,262 +1,484 @@
 [
   {
     "id": "EPGDTA",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPKKTA",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPKTCR",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPLBTA",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPPOTAN",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPPOTAS",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPRZCR",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPRZTA",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPSCTA",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPSYTA",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAD11C",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAD1E",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAD1W",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAD23C",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAD2E",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAD3W",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAE",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAMID",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAMO",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAN",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAS",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWAW",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWBH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWBL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_N_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWBM",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWBXH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWBXL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_N_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWC1",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_S_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWCH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_S_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWCL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_S_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWCM",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_S_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWDEH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWDL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_N_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWDM",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWDWH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWE1",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWEH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWEL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWEM",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWFH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWFIS",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWFL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWFM",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWFXH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWFXL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWG1",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWGH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWGL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWGM",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWGXH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWGXL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWJ1",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWJH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWJL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWJM",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWNH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWNL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWNM",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_NE_CTR",
+      "EPWW_N_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWRH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWRL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWRM",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_E_CTR",
+      "EPWW_S_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWTEH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_S_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWTL",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_S_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWTM",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_S_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   },
   {
     "id": "EPWWTWH",
-    "positionPriority": []
+    "positionPriority": [
+      "EPWW_S_CTR",
+      "EPWW_U_CTR",
+      "EPWW_CTR"
+    ]
   }
 ]
