@@ -1,10 +1,16 @@
 [
   {
     "id": "EYPAFI",
-    "positionPriority": []
+    "positionPriority": [
+      "EYPA_APP",
+      "EYVL_CTR"
+    ]
   },
   {
     "id": "EYPATA",
-    "positionPriority": []
+    "positionPriority": [
+      "EYPA_APP",
+      "EYVL_CTR"
+    ]
   }
 ]
