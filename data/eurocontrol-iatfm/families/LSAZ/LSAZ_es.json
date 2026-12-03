@@ -1,13 +1,5 @@
 [
   {
-    "id": "LSAZ195A",
-    "positionPriority": []
-  },
-  {
-    "id": "LSAZ195B",
-    "positionPriority": []
-  },
-  {
     "id": "LSAZDELTA",
     "positionPriority": [
       "LSAZ_S_CTR",
