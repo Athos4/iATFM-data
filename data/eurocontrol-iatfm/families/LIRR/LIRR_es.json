@@ -47,15 +47,30 @@
   },
   {
     "id": "LIRLCR",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRL_APP",
+      "LIRR_TS_CTR",
+      "LIRR_US_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRMRTA1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRM_APP",
+      "LIRR_TS_CTR",
+      "LIRR_US_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRMRTA2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRM_APP",
+      "LIRR_TS_CTR",
+      "LIRR_US_CTR",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRNCR",
@@ -126,35 +141,51 @@
   },
   {
     "id": "LIRRCN2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRCN3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRCN4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRCN5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRCN6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRCN7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRCN8",
-    "positionPriority": []
-  },
-  {
-    "id": "LIRRD67",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRREE1",
@@ -338,31 +369,51 @@
   },
   {
     "id": "LIRRND2",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRND3",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRND4",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRND5",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRND6",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRND7",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRND8",
-    "positionPriority": []
+    "positionPriority": [
+      "LIBB_EU_CTR",
+      "LIBB_ES_CTR"
+    ]
   },
   {
     "id": "LIRRNE1",
@@ -605,7 +656,10 @@
   },
   {
     "id": "LIRRTE1",
-    "positionPriority": []
+    "positionPriority": [
+      "LIRF_TW1_APP",
+      "LIRR_NE_CTR"
+    ]
   },
   {
     "id": "LIRRTS1",
