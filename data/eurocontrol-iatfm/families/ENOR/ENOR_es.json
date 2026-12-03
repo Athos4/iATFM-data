@@ -1,6 +1,127 @@
 [
   {
+    "id": "ENANTA",
+    "positionPriority": [
+      "ENBD_25_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENATTA",
+    "positionPriority": [
+      "ENBD_26_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENBD18",
+    "positionPriority": [
+      "ENBD_18_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENBD19",
+    "positionPriority": [
+      "ENBD_18_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENBD23",
+    "positionPriority": [
+      "ENBD_24_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENBD24",
+    "positionPriority": [
+      "ENBD_24_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENBD25",
+    "positionPriority": [
+      "ENBD_25_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENBD26",
+    "positionPriority": [
+      "ENBD_26_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENBD27",
+    "positionPriority": [
+      "ENBD_24_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENBDH",
+    "positionPriority": [
+      "ENBD_HL_CTR",
+      "ENBD_24_CTR",
+      "ENBD_S_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENBDHA",
+    "positionPriority": [
+      "ENBD_26_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENBDL",
+    "positionPriority": [
+      "ENBD_25_CTR",
+      "ENBD_N_CTR",
+      "ENBD_CTR"
+    ]
+  },
+  {
+    "id": "ENBDON",
+    "positionPriority": []
+  },
+  {
+    "id": "ENBDOS",
+    "positionPriority": []
+  },
+  {
+    "id": "ENBDOSS",
+    "positionPriority": []
+  },
+  {
+    "id": "ENBOTA",
+    "positionPriority": []
+  },
+  {
     "id": "ENCNTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENDUTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENEVTA",
     "positionPriority": []
   },
   {
@@ -9,6 +130,30 @@
   },
   {
     "id": "ENGMCR",
+    "positionPriority": []
+  },
+  {
+    "id": "ENJATZ",
+    "positionPriority": []
+  },
+  {
+    "id": "ENKRTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENKRTAWC",
+    "positionPriority": []
+  },
+  {
+    "id": "ENNATA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENOBOA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENOLTA",
     "positionPriority": []
   },
   {
@@ -196,7 +341,23 @@
     "positionPriority": []
   },
   {
+    "id": "ENROTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENSBTIA",
+    "positionPriority": []
+  },
+  {
     "id": "ENSGTIA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENTCTA",
+    "positionPriority": []
+  },
+  {
+    "id": "ENVATA",
     "positionPriority": []
   }
 ]

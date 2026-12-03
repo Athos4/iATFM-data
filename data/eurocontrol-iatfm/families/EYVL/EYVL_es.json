@@ -1,0 +1,68 @@
+[
+  {
+    "id": "EYKAFI",
+    "positionPriority": [
+      "EYPA_APP",
+      "EYVL_CTR"
+    ]
+  },
+  {
+    "id": "EYKATA",
+    "positionPriority": [
+      "EYPA_APP",
+      "EYVL_CTR"
+    ]
+  },
+  {
+    "id": "EYPAFI",
+    "positionPriority": [
+      "EYPA_APP",
+      "EYVL_CTR"
+    ]
+  },
+  {
+    "id": "EYPATA",
+    "positionPriority": [
+      "EYPA_APP",
+      "EYVL_CTR"
+    ]
+  },
+  {
+    "id": "EYVCE",
+    "positionPriority": [
+      "EYVL_CTR"
+    ]
+  },
+  {
+    "id": "EYVCL",
+    "positionPriority": [
+      "EYVL_CTR"
+    ]
+  },
+  {
+    "id": "EYVCM",
+    "positionPriority": [
+      "EYVL_CTR"
+    ]
+  },
+  {
+    "id": "EYVCU",
+    "positionPriority": [
+      "EYVL_CTR"
+    ]
+  },
+  {
+    "id": "EYVIFI",
+    "positionPriority": [
+      "EYVI_APP",
+      "EYVL_CTR"
+    ]
+  },
+  {
+    "id": "EYVITA",
+    "positionPriority": [
+      "EYVI_APP",
+      "EYVL_CTR"
+    ]
+  }
+]
