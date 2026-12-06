@@ -1,0 +1,24 @@
+[
+
+  // LOA-EGTT-LFFF_EN_v7 | 3.2.1 | EGTT ACC to LFFF ACC
+  {"fix": "XIDIL", "routes": ["HARDY-XIDIL", "XIDIL-HARDY", "XIDIL-PETAX", "PETAX-XIDIL"], "givingSector": "EGTT*", "receivingSector": "LFFF*", "ades": ["LFPG", "LFPB", "LFPT"], "type": "jet", "xfl": 260},
+  {"fix": "XIDIL", "routes": ["HARDY-XIDIL", "XIDIL-HARDY", "XIDIL-PETAX", "PETAX-XIDIL"], "givingSector": "EGTT*", "receivingSector": "LFFF*", "ades": ["LFPG", "LFPB", "LFPT"], "type": "prop", "xfl": 220},
+  {"fix": "SITET", "routes": ["DRAKE-SITET", "SITET-DRAKE", "GWC-SITET", "SITET-GWC", "SITET-ETRAT", "ETRAT-SITET"], "givingSector": "EGTT*", "receivingSector": "LFFF*", "ades": ["LFPO", "LFPV", "LFPN", "LFPM", "LFBI", "LFBL", "LFBU", "LFBX", "LFLX", "LFRJ", "LFRM", "LFOA", "LFOC", "LFOD", "LFOE", "LFOF", "LFOG", "LFOH", "LFOI", "LFOJ", "LFOK", "LFOL", "LFOM", "LFON", "LFOO", "LFOQ", "LFOR", "LFOS", "LFOT", "LFOU", "LFOV", "LFOW", "LFOX", "LFOY", "LFOZ"], "xfl": 270},
+  {"fix": "XIDIL", "routes": ["HARDY-XIDIL", "XIDIL-HARDY", "XIDIL-PETAX", "PETAX-XIDIL"], "givingSector": "EGTT*", "receivingSector": "LFFF*", "ades": ["LFOB", "LFOP"], "xfl": 190},
+  // Non automatise | p. PDF 12 | (U)L612 | XAMAB | FL290 | Departure London TMA (except EGSS EGSC) bound to Lyon Group, St Yan Group, Strasbourg Group, Basel Group, LSZH and LSMD | condition géographique ou opérationnelle
+
+  // LOA-EGTT-LFRR_EN_v9 | 3.2.1 | EGTT ACC to LFRR ACC
+  {"fix": "LIZAD", "givingSector": "EGTT*", "receivingSector": "LFRR*", "ades": ["EGJA", "EGJB", "EGJJ"], "xfl": {"minFL": 0, "maxFL": 250}},
+  {"fix": "XAMAB", "routes": ["HAWKE-XAMAB", "XAMAB-HAWKE", "XAMAB-VEULE", "VEULE-XAMAB"], "givingSector": "EGTT*", "receivingSector": "LFRR*", "ades": ["LFLC", "LFLN", "LFLO", "LFLV"], "xfl": {"minFL": 0, "maxFL": 330}},
+  {"fix": "AMPOP", "givingSector": "EGTT*", "receivingSector": "LFRR*", "adep": "EGHQ", "xfl": {"minFL": 0, "maxFL": 350}},
+  {"fix": "TALIG", "givingSector": "EGTT*", "receivingSector": "LFRR*", "adep": "EGHQ", "xfl": {"minFL": 0, "maxFL": 350}},
+  {"fix": "DOLUR", "givingSector": "EGTT*", "receivingSector": "LFRR*", "adep": "EGHQ", "xfl": {"minFL": 0, "maxFL": 350}},
+  {"fix": "XAMAB", "routes": ["HAWKE-XAMAB", "XAMAB-HAWKE", "XAMAB-VEULE", "VEULE-XAMAB"], "givingSector": "EGTT*", "receivingSector": "LFRR*", "ades": ["LFSD", "LFGJ", "LFGB", "LFSM", "LFSB", "LFGA"], "xfl": {"minFL": 0, "maxFL": 350}}
+  // Non automatise | p. PDF 15 | FRA | LIZAD | FL330 max | ARR LFRR FIR | condition géographique ou opérationnelle
+  // Non automatise | p. PDF 15 | FRA | ANNET | FL330 max | ARR LFRR FIR | condition géographique ou opérationnelle
+  // Non automatise | p. PDF 15 | FRA | SALCO MANIG | FL330 max | ARR LFRR FIR | condition géographique ou opérationnelle
+  // Non automatise | p. PDF 15 | N866, M195 N63, (U)N621 | LORKU LELNA | FL350 max | DEP EGKB EGKK EGLL EGTO EGWU EGLF EGHL EGLK EGTF EGVO EGTD | tronçon ATS absent de la navdata au COP
+  // Non automatise | p. PDF 15 | N866, M195 N63, (U)N621 | LORKU LELNA | FL230-FL290 | DEP EGKB EGKK EGKK EGLL EGTO EGWU EGLF EGHL EGLK EGTF EGVO EGTD with ARR LFRR FIR | condition géographique ou opérationnelle
+  // Non automatise | p. PDF 15 | N866, M195 N63, (U)N621 | LORKU LELNA | FL230-FL250 | ARR LFRD | tronçon ATS absent de la navdata au COP
+  // Non automatise | p. PDF 15 | N866, M195 N63, (U)N621 | LORKU LELNA | FL210 | DEP EGHH EGHI | tronçon ATS absent de la navdata au COP
+]

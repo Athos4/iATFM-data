@@ -1,0 +1,42 @@
+[
+
+  // LOA-LSAG-LFEE_EN_v8 | 3.2.1 | LSAG ACC to LFEE ACC
+  {"fix": "PENDU", "routes": ["ARBOS-PENDU", "GILIR-PENDU"], "givingSector": "LSAG*", "receivingSector": "LFEE*", "adep": ["LSGC", "LSGK", "LSMP", "LSTS", "LSGG", "LSGL", "LSGP", "LFLI", "LFHN"], "xfl": {"minFL": 0, "maxFL": 240}},
+  {"fix": "PENDU", "routes": ["ARBOS-PENDU", "GILIR-PENDU"], "givingSector": "LSAG*", "receivingSector": "LFEE*", "ades": ["EDSB", "EDTL"], "xfl": {"minFL": 0, "maxFL": 300}},
+  {"fix": "PENDU", "routes": ["ARBOS-PENDU", "GILIR-PENDU"], "givingSector": "LSAG*", "receivingSector": "LFEE*", "ades": ["EDFH", "ELLX", "EDDR", "EDRZ"], "xfl": {"minFL": 0, "maxFL": 340}},
+  // Non automatise | p. PDF 12 | ARBOS/GILIR - PENDU | PENDU | FL280 | MAX FL for traffic DEP LFHM LFHU LFKA LFKX LFLB LFLE LFLJ LFLP LFHJ LFHS LFHV LFHW LFKL LFKY LFLG LFLL LFLM LFLS LFLU LFLY LFMH LFXA LSGS MAX FL for traffic ARR LFEE FIR | condition géographique ou opérationnelle
+  // Non automatise | p. PDF 12 | ARBOS/GILIR - PENDU | PENDU | FL220 | On coordination only | condition additionnelle
+
+  // LOA-LSAG-LFFF_EN_v6 | 3.2.1 | LSAG to LFFF
+  {"fix": "IBABA", "routes": "SIROD-IBABA-TUTAX", "givingSector": "LSAG*", "receivingSector": "LFFF*", "adep": ["LSGG", "LSGL", "LSGP", "LFLI", "LFHN"], "xfl": {"minFL": 0, "maxFL": 220}},
+  // Non automatise | p. PDF 11 | PAS-IBABA-DJL | DJL | FL240 or 195<RFL<235 | MAX FL for traffic DEP LSGG LSGL LSGP LFLI LFHN with destination LFPG LFPB LFPT LFOB LFQA LFQB LFOK | allocation conditionnelle ou non continue
+  // Non automatise | p. PDF 11 | SAPRE-DJL | DJL | FL280 or 195<RFL<275 | MAX FL for traffic DEP LSER LSER LSGB LSGC LSGE LSGK LSGN LSGR LSGS LSGT LSGY LSEA LSEG LSEY LSMP LSTA LSTB LSTO LSTR LSTS LSTZ | allocation conditionnelle ou non continue
+  // Non automatise | p. PDF 11 | SAPRE-DJL | DJL | FL240 or 195<RFL<235 | MAX FL for traffic DEP LSGG LSGL LSGP LFLI LFHN with destination LFPG LFPB LFPT LFOB LFQA LFQB LFOK | allocation conditionnelle ou non continue
+  // Non automatise | p. PDF 11 | UNKIR-DJL | DJL | FL380 max | Forbidden: Jets ARR LFPG ARR LFOB LFPT | condition additionnelle
+  // Non automatise | p. PDF 11 | UNKIR-DJL | DJL | FL380 or 195<RFL<375 | MAX FL for traffic DEP LIMA LIMB LIMC LIME LIMF LIMG LIML LIMN LIMP LIMS LIMW LIMZ LSZA LSZL LSZS with destination LFPG (prop only) LFPB Max FL for flights overflying FR | RFL, type et survol
+  // Non automatise | p. PDF 11 | UNKIR-DJL | DJL | FL320 or 195<RFL<315 | MAX FL for traffic DEP LIM* (except LIMJ) with destination LFPO LFPN LFPV | allocation conditionnelle ou non continue
+  // Non automatise | p. PDF 11 | UNKIR-GIVRI | GIVRI | FL380 or 195<RFL<375 | Only ARR LFPG (jets) LFOB LFPT | RFL et type
+  // Non automatise | p. PDF 11 | IBODI-GOTED | GOTED | FL340/FL320 | Available on Geneva ATC request for traffic not able to climb FL360 | condition additionnelle
+
+  // LOA-LSAG-LFMM_EN_v5 | 3.2.1 | LSAG to LFMM ACC
+  {"fix": "VEVAR", "routes": "MEDAM-VEVAR-GAPDO", "givingSector": "LSAG*", "receivingSector": "LFMM*", "adep": ["LSGG", "LSGL", "LSGP", "LFLI", "LFHN", "LSGC", "LSGS", "LSGK", "LSMP"], "ades": ["LFMD", "LFMN", "LFMF", "LFTZ", "LFMC", "LFTF", "LFTH"], "xfl": {"minFL": 0, "maxFL": 230}},
+  {"fix": "BALSI", "givingSector": "LSAG*", "receivingSector": "LFMM*", "adep": ["LSZH", "LSMD", "EDTD", "EDTM", "LSZA", "LFSB", "LFSM", "LFGB", "LFGA"], "ades": ["LEBL", "LEGE", "LERS", "LELL", "LEDA"], "xfl": {"minFL": 0, "maxFL": 350}},
+  {"fix": "ARGIS", "routes": "ARGIS-DEPUL-LSE", "givingSector": "LSAG*", "receivingSector": "LFMM*", "adep": ["LSGG", "LSGL", "LSGP", "LFLI", "LFHN"], "xfl": {"minFL": 0, "maxFL": 190}},
+  {"fix": "GIGUS", "routes": "GIGUS-AMVAR-OSMAS", "givingSector": "LSAG*", "receivingSector": "LFMM*", "ades": ["LFLL", "LFLY", "LFLS", "LFLU", "LFLB", "LFLP"], "xfl": {"minFL": 0, "maxFL": 200}},
+  {"fix": "ARGIS", "routes": "MILPA-NUSBA-ARGIS", "givingSector": "LSAG*", "receivingSector": "LFMM*", "ades": ["LFLU", "LFMH"], "xfl": {"minFL": 0, "maxFL": 270}},
+  {"fix": "GIGUS", "routes": "RONOP-GIGUS-BALSI", "givingSector": "LSAG*", "receivingSector": "LFMM*", "ades": "LFMH", "xfl": {"minFL": 0, "maxFL": 300}},
+  {"fix": "NINTU", "givingSector": "LSAG*", "receivingSector": "LFMM*", "ades": ["LFLC", "LFLV", "LFLO", "LFLN"], "xfl": {"minFL": 0, "maxFL": 310}},
+  {"fix": "NINTU", "givingSector": "LSAG*", "receivingSector": "LFMM*", "adep": ["LSZB", "LSZC", "LSZG", "LSME", "LSMA", "LSGC", "LSGS", "LSGK", "LSMP"], "xfl": {"minFL": 0, "maxFL": 310}},
+  {"fix": "BALSI", "givingSector": "LSAG*", "receivingSector": "LFMM*", "adep": ["LSZB", "LSZC", "LSZG", "LSME", "LSMA", "LSGC", "LSGS", "LSGK", "LSMP"], "xfl": {"minFL": 0, "maxFL": 310}},
+  {"fix": "GIGUS", "routes": "RONOP-GIGUS-BALSI", "givingSector": "LSAG*", "receivingSector": "LFMM*", "adep": ["LIMF", "LIMW", "LIMZ"], "xfl": {"minFL": 0, "maxFL": 320}},
+  {"fix": "VEVAR", "routes": "MEDAM-VEVAR-GAPDO", "givingSector": "LSAG*", "receivingSector": "LFMM*", "adep": ["LSGC", "LSGS", "LSGK", "LSMP", "LSGG", "LSGL", "LSGP", "LFLI", "LFHN", "LSZB", "LSZC", "LSZG", "LSME", "LSMA"], "xfl": {"minFL": 0, "maxFL": 330}},
+  {"fix": "VEVAR", "routes": "MEDAM-VEVAR-GAPDO", "givingSector": "LSAG*", "receivingSector": "LFMM*", "ades": ["LFMD", "LFMN", "LFMF", "LFTZ", "LFMC", "LFTF", "LFTH"], "xfl": {"minFL": 0, "maxFL": 330}},
+  {"fix": "GIGUS", "routes": "RONOP-GIGUS-BALSI", "givingSector": "LSAG*", "receivingSector": "LFMM*", "ades": ["LFLC", "LFLV", "LFLO", "LFLN"], "xfl": {"minFL": 0, "maxFL": 340}},
+  {"fix": "GIGUS", "routes": "RONOP-GIGUS-BALSI", "givingSector": "LSAG*", "receivingSector": "LFMM*", "adep": ["LIMA", "LIMB", "LIMC", "LIME", "LIMG", "LIML", "LIMN", "LIMP", "LIMS", "LSZL", "LSZA", "LSZS"], "xfl": {"minFL": 0, "maxFL": 340}},
+  {"fix": "NINTU", "givingSector": "LSAG*", "receivingSector": "LFMM*", "ades": "LFCR", "xfl": {"minFL": 0, "maxFL": 350}},
+  {"fix": "BALSI", "givingSector": "LSAG*", "receivingSector": "LFMM*", "ades": ["LFHO", "LFMA", "LFMI", "LFML", "LFMO", "LFMV", "LFMY", "LFMQ", "LFMT", "LFMU", "LFTW"], "xfl": {"minFL": 0, "maxFL": 350}},
+  {"fix": "NINTU", "givingSector": "LSAG*", "receivingSector": "LFMM*", "adep": ["LSZH", "LSZA", "LSZS", "LSMD", "EDTD", "EDTM", "LFSB", "LFSM", "LFGB", "LFGA"], "xfl": {"minFL": 0, "maxFL": 370}},
+  {"fix": "BALSI", "givingSector": "LSAG*", "receivingSector": "LFMM*", "adep": ["LSZH", "LSMD", "EDTD", "EDTM", "LSZA", "LFSB", "LFSM", "LFGB", "LFGA"], "xfl": {"minFL": 0, "maxFL": 370}}
+  // Non automatise | p. PDF 13 | MILPA-ONNOF-BALSI GEVEA-INCUS-BALSI DCTs BALSI | BALSI | FL210 | Forbidden | interdiction
+  // Non automatise | p. PDF 13 | PAS-BALSI | BALSI | FL190 (QFU04) FL150 (QFU22) | MAX FL for traffic DEP LSGG LSGL LSGP LFLI LFHN | allocation conditionnelle ou non continue
+]

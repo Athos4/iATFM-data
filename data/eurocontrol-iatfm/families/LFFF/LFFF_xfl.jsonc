@@ -1,0 +1,68 @@
+[
+
+  // LOA-EBBU-LFFF_EN_v6 | 3.2.2 | LFFF ACC to EBBU ACC
+  {"fix": "VALEK", "routes": ["VALEK-LUTAX", "VALEK-LIPNI"], "givingSector": "LFFF*", "receivingSector": "EBBU*", "ades": "EDRK", "xfl": 230},
+  // Non automatise | p. PDF 12 | N873 VEKIN DCT ADUTO | ADUTO | FL240* | ARR EHWO EHGR EHBD EHVK | condition EDYY / coordination
+  // Non automatise | p. PDF 12 | N873 VEKIN DCT ADUTO | ADUTO | FL180* | ARR EBOS EBFN | condition EDYY / coordination
+  // Non automatise | p. PDF 12 | Z173 Z373 | ARVOL | FL160* | ARR EBCI | condition EDYY / coordination
+  // Non automatise | p. PDF 12 | M617 CMB DCT ROBAL | CIV | FL220 | ARR EB** & EHBK | COP extérieur au tronçon
+
+  // LOA-EDYY-LFFF_EN_v1 | 3.2.2 | LFFF ACC to EDYY UAC
+  {"fix": "ARDEN", "routes": "CTL-ARDEN", "givingSector": "LFFF*", "receivingSector": "EDYY*", "ades": ["EDDK", "ETNG", "ETNN", "EDGS", "EDKB", "EDKL"], "xfl": 300},
+  // Non automatise | p. PDF 9 | VEKIN - ADUTO | VEKIN | FL260 | Long Haul departing LFP* | long-courrier
+  // Non automatise | p. PDF 9 | MMD/SUIPE/RANUX - VALEK | VALEK | FL310 | Long Haul departing LFP* ARR EDDK ETNG ETNN EDGS EDKB EDKL | long-courrier
+
+  // LOA-EGTT-LFFF_EN_v7 | 3.2.2 | LFFF ACC to EGTT ACC
+  {"fix": "RATUK", "givingSector": "LFFF*", "receivingSector": "EGTT*", "ades": ["EGLC", "EGKB", "EGMC", "EGMD", "EGTO", "EGTR", "EGSG", "EGSX"], "xfl": 190},
+  {"fix": "RATUK", "givingSector": "LFFF*", "receivingSector": "EGTT*", "ades": "EGSU", "xfl": 170},
+  {"fix": "RATUK", "givingSector": "LFFF*", "receivingSector": "EGTT*", "ades": ["EGXW", "EGUL", "EGUN", "EGSH"], "xfl": 150},
+  {"fix": "KESAX", "routes": ["KESAX-KUNAV", "KUNAV-KESAX", "OPALE-KESAX", "KESAX-OPALE"], "givingSector": "LFFF*", "receivingSector": "EGTT*", "ades": ["EGGW", "EGSS", "EGSC", "EGUN", "EGUL"], "xfl": {"minFL": 180, "maxFL": 260}},
+  // Non automatise | p. PDF 13 | UT421 | KESAX | FL200 | ARR EGKA (level by KUNAV) | niveau à atteindre à KUNAV
+  // Non automatise | p. PDF 13 | T20, N20 | ABB | FL120-FL180 | ARR EGLL EGWU EGLD all RFL ARR EGBB EGBE EGNX EGNE EGXW EGSH with RFL>200 | condition géographique ou opérationnelle
+  // Non automatise | p. PDF 13 | ABNUR-DIMAL-ALESO | ABNUR | FL200-FL260 | ARR EGLL EGWU EGLD all RFL ARR EGBB EGBE EGNX EGNE EGXW EGSH with RFL>200 | condition géographique ou opérationnelle
+  // Non automatise | p. PDF 13 | A34 | SITET | FL120 max | Non-jet with ARR London TMA after coordination | coordination préalable
+
+  // LOA-LFBB-LFFF_EN_v7 | 3.2.2 | LFFF ACC to LFBB ACC
+  {"fix": null, "routes": "AMB-SOPIL", "givingSector": "LFFF*", "receivingSector": "LFBB*", "ades": ["LFBH", "LFBL", "LFBN", "LFBU"], "xfl": 190},
+  {"fix": "SIQLE", "givingSector": "LFFF*", "receivingSector": "LFBB*", "adep": ["LFOK", "LFLA", "LFQA", "LFQB"], "xfl": 260},
+  // Non automatise | p. PDF 14 | SID AGOPA SID ERIXU SID LATRA | UIR boundary | FL260 | DEP LFPG LFPB LFPT LFOB | départ par SID, limite UIR
+  // Non automatise | p. PDF 14 | SID AGOPA SID ERIXU SID LATRA | UIR boundary | FL250 | DEP LFPO LFPN LFPV | départ par SID, limite UIR
+
+  // LOA-LFFF-LFEE_EN_v6 | 3.2.1 | LFFF ACC to LFEE ACC
+  {"fix": "GIMER", "routes": "RENSA-GIMER", "givingSector": "LFFF*", "receivingSector": "LFEE*", "adep": ["LFJL", "ELLX", "EBLG", "EDDR", "EDFH", "EDLN", "EDRT", "EDSB", "EHBK", "ETAD", "ETAR", "ETSB"], "xfl": 310},
+  {"fix": null, "routes": "GELTA-MELKO", "givingSector": "LFFF*", "receivingSector": "LFEE*", "adep": ["LFRG", "LFRK", "LFOH", "LFRC", "LFJR", "LFOE", "LFOP", "LFOT", "LFRM"], "xfl": 330},
+  {"fix": "BRY", "routes": "BRY-CLM", "givingSector": "LFFF*", "receivingSector": "LFEE*", "ades": ["LFAC", "LFAQ", "LFAT", "LFAV", "LFAY", "LFQQ", "LFQO", "LFQT", "EBCV", "EBKT"], "xfl": 320},
+  {"fix": "JOCUZ", "routes": "NUCIF-JOCUZ", "givingSector": "LFFF*", "receivingSector": "LFEE*", "ades": ["EDFH", "EDFM", "ETAD", "ETAR", "ETOR"], "xfl": 340},
+  {"fix": "JOCUZ", "routes": "NUCIF-JOCUZ", "givingSector": "LFFF*", "receivingSector": "LFEE*", "ades": ["EDDR", "EDRZ", "EDSB", "EDTL", "ELLX", "LFGA", "LFJL", "LFSG", "LFSI", "LFSN", "LFSO", "LFST"], "xfl": 280},
+  // Non automatise | p. PDF 16 | ATREX-VESAN-RATUK | FL265 | FL260 | DEP LFPG LFPB LFPT LFPO LFPN LFPV | RFL et limite verticale de secteur
+  // Non automatise | p. PDF 16 | NURMO-CMB | FL265 | FL260 | DEP LFPG LFPB LFPT LFPO LFPN LFPV LFOB | RFL et limite verticale de secteur
+  // Non automatise | p. PDF 16 | RANUX-MEDOX-VALEK | FL315 | FL310 | DEP LFPG LFPB LFPT LFPO LFPN LFPV LFOB | RFL et limite verticale de secteur
+  // Non automatise | p. PDF 16 | BUBLI-LUVAL LASIV-LANVI | FL265 | FL260 | DEP LFPG LFPB LFPT LFPO LFPN LFPV LFOB | limite verticale de secteur
+  // Non automatise | p. PDF 16 | BAGBI-SIZZA PIBAT-CACHI-AVLON | FL345 | FL340 | DEP LFLL LFLB LFLS LFLU LFLY with RFL>345 | RFL
+  // Non automatise | p. PDF 16 | AVLON-OKRIX | FL345 | FL340 | DEP LFLC with RFL>345 | RFL
+  // Non automatise | p. PDF 16 | TUTAX-OBURO DJL-TUNOR DJL-OKRIX | FL385 | FL380 max | DEP Geneva Area and Geneva Group with RFL>345 | RFL
+
+  // LOA-LFFF-LFMM_EN_v7 | 3.2.1 | LFFF ACC to LFMM ACC
+  {"fix": "FEDZI", "routes": "MOU-FEDZI", "givingSector": "LFFF*", "receivingSector": "LFMM*", "ades": ["LFLB", "LFLP"], "xfl": 200},
+  {"fix": "MOU", "givingSector": "LFFF*", "receivingSector": "LFMM*", "ades": ["LFHJ", "LFHS", "LFHV", "LFHW", "LFKL", "LFKY", "LFLG", "LFLL", "LFLM", "LFLS", "LFLU", "LFLY", "LFMH", "LFXA"], "xfl": 200},
+
+  // LOA-LFFF-LFRR_EN_v9 | 3.2.1 | LFFF ACC to LFRR ACC
+  {"fix": "RUBIX", "routes": ["ELCOB-RUBIX", "RUBIX-ELCOB", "RUBIX-SENLO", "SENLO-RUBIX"], "givingSector": "LFFF*", "receivingSector": "LFRR*", "adep": ["LFPG", "LFPB", "LFPT", "LFOB"], "xfl": 290},
+  {"fix": "GALBO", "routes": ["EKRAS-GALBO", "GALBO-EKRAS", "LGL-GALBO", "GALBO-LGL"], "givingSector": "LFFF*", "receivingSector": "LFRR*", "adep": ["LFPB", "LFPG", "LFPN", "LFPO", "LFPT", "LFPV", "LFOB"], "xfl": 290},
+  {"fix": "GALBO", "routes": ["EKRAS-GALBO", "GALBO-EKRAS", "LGL-GALBO", "GALBO-LGL"], "givingSector": "LFFF*", "receivingSector": "LFRR*", "ades": ["LFRN", "LFRD", "LFRT"], "xfl": 230},
+  {"fix": "DIDAK", "routes": ["DIDAK-ARDOD", "ARDOD-DIDAK", "ROLEN-DIDAK", "DIDAK-ROLEN"], "givingSector": "LFFF*", "receivingSector": "LFRR*", "ades": ["LFRE", "LFRI", "LFRS", "LFRZ", "LFFI", "LFOU", "LFEY"], "xfl": 270},
+
+  // LOA-LFFF_EN_v11 | 3.2.1 | LFFF W ACC to LFFF E ACC
+  // Non automatise | p. PDF 12 | DUCRA-RESMI AHVEC-RESMI | FL265 | FL270 | ARR LFLX LFQG LFOA LFBU LFLD | limite verticale de secteur
+  // Non automatise | p. PDF 12 | CTL-MMD | FL265 | FL270 | ARR LFJL ELLX ETAR EDLN EDFH EBLG EHBK EDDR ETAD ETSB | limite verticale de secteur
+
+  // LOA-LFFF_EN_v11 | 3.2.2 | LFFF E ACC to LFFF W ACC
+  {"fix": "GILUX", "routes": ["DOMOD-GILUX", "GILUX-DOMOD", "GILUX-MOTAL", "MOTAL-GILUX"], "givingSector": ["LFFFAO", "LFFFAR", "LFFFTL", "LFFFTM", "LFFFUJ", "LFFFUS"], "receivingSector": ["LFFFAP", "LFFFOG", "LFFFOT", "LFFFOY", "LFFFRT", "LFFFTB", "LFFFTE", "LFFFTH", "LFFFTN", "LFFFTP", "LFFFUK", "LFFFUZ"], "ades": "LFRM", "xfl": 120},
+  // Non automatise | p. PDF 13 | NIPOR-RANUX | FL265 | FL260 | DEP Paris TMA | limite verticale de secteur et performance
+
+  // LOA-LSAG-LFFF_EN_v6 | 3.2.2 | LFFF to LSAG
+  {"fix": "LUSAR", "routes": "PIBAT-LUSAR-LIRKO", "givingSector": "LFFF*", "receivingSector": "LSAG*", "ades": ["LSGG", "LSGL", "LSGP", "LFLI", "LFHN", "LSER", "LSGB", "LSGC", "LSGE", "LSGK", "LSGN", "LSGR", "LSGT", "LSGY", "LSEA", "LSEG", "LSEY", "LSMP", "LSTA", "LSTB", "LSTO", "LSTR", "LSTS", "LSTZ", "LFLJ"], "xfl": {"minFL": 0, "maxFL": 230}},
+  {"fix": "LUSAR", "routes": "PIBAT-LUSAR-LIRKO", "givingSector": "LFFF*", "receivingSector": "LSAG*", "ades": ["LSZB", "LSZG"], "xfl": {"minFL": 0, "maxFL": 250}},
+  {"fix": "LUSAR", "routes": "PIBAT-LUSAR-LIRKO", "givingSector": "LFFF*", "receivingSector": "LSAG*", "ades": ["LSZA", "LSZC", "LSZE", "LSZF", "LSZH", "LSZI", "LSZJ", "LSZK", "LSZL", "LSZM", "LSZN", "LSZO", "LSZP", "LSZQ", "LSZR", "LSZS", "LSZT", "LSZU", "LSZV", "LSZW", "LSZX"], "xfl": {"minFL": 0, "maxFL": 270}},
+  {"fix": "MOKIP", "routes": "MOU-MOKIP-KENTY", "givingSector": "LFFF*", "receivingSector": "LSAG*", "ades": "LSGS", "xfl": {"minFL": 0, "maxFL": 270}}
+]

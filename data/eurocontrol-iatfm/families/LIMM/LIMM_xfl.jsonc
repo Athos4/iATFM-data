@@ -1,0 +1,10 @@
+[
+
+  // LOA-LIMM-LFMM_EN_v4 | 3.2.1 | LIMM ACC to LFMM ACC
+  {"fix": "BORDI", "givingSector": "LIMM*", "receivingSector": "LFMM*", "adep": ["LIMJ", "LIMZ"], "ades": ["LFML", "LFMQ", "LFMV", "LFMY", "LFMA", "LFMO", "LFMI", "LFTH", "LFTW", "LFTF"], "xfl": 230},
+  {"fix": "VAMTU", "routes": "VAMTU-KOLON", "givingSector": "LIMM*", "receivingSector": "LFMM*", "ades": ["LFMT", "LFMU", "LFNG", "LFMP", "LFMK"], "xfl": 350},
+  {"fix": "BORDI", "routes": "BORDI-KOLON", "givingSector": "LIMM*", "receivingSector": "LFMM*", "ades": ["LFMT", "LFMU", "LFNG", "LFMP", "LFMK"], "xfl": 350},
+  {"fix": "TORTU", "givingSector": "LIMM*", "receivingSector": "LFMM*", "ades": ["LIEA", "LIEO"], "xfl": 350},
+  {"fix": "TORTU", "givingSector": "LIMM*", "receivingSector": "LFMM*", "ades": ["LFKJ", "LFKF"], "xfl": 230},
+  {"fix": "TORTU", "givingSector": "LIMM*", "receivingSector": "LFMM*", "adep": ["LIMJ", "LIMG"], "xfl": 190}
+]

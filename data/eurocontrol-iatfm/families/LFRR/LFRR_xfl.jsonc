@@ -1,0 +1,64 @@
+[
+
+  // LOA-EGTT-LFRR_EN_v9 | 3.2.2 | LFRR ACC to EGTT ACC
+  {"fix": "REVTU", "routes": ["REVTU-BOLRO", "BOLRO-REVTU", "UPALO-REVTU", "REVTU-UPALO", "REVTU-ODREP", "ODREP-REVTU", "REVTU-ORIST", "ORIST-REVTU"], "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": ["EGHH", "EGHI", "EGDM", "EGHR"], "xfl": 220},
+  {"fix": "AKIKI", "routes": ["AKIKI-GARMI", "GARMI-AKIKI", "EKRAS-AKIKI", "AKIKI-EKRAS"], "givingSector": "LFRR*", "receivingSector": "EGTT*", "adep": ["EGJJ", "EGJB", "EGJA"], "xfl": 240},
+  {"fix": "DIKRO", "routes": ["DIKRO-EPATI", "EPATI-DIKRO", "EKRAS-DIKRO", "DIKRO-EKRAS", "DIKRO-ELDOP", "ELDOP-DIKRO"], "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": ["EGGW", "EGSS", "EGSC", "EGTC", "EGUN", "EGUL"], "xfl": 380},
+  {"fix": "NEVIL", "routes": ["ANGLO-NEVIL", "NEVIL-ANGLO"], "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": ["EGLC", "EGMD", "EGMC", "EGKB", "EGTO", "EGSG", "EGSX"], "xfl": 220},
+  {"fix": "NEVIL", "routes": ["ANGLO-NEVIL", "NEVIL-ANGLO"], "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": "EGKA", "xfl": 210},
+  {"fix": "NEVIL", "routes": ["ANGLO-NEVIL", "NEVIL-ANGLO"], "givingSector": "LFRR*", "receivingSector": "EGTT*", "adep": ["EGJA", "EGJB", "EGJJ", "LFRK", "LFRC", "LFRG", "LFRD"], "xfl": 190},
+  {"fix": "AMPOP", "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": "EGHQ", "xfl": {"minFL": 0, "maxFL": 280}},
+  {"fix": "TALIG", "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": "EGHQ", "xfl": {"minFL": 0, "maxFL": 280}},
+  {"fix": "DOLUR", "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": "EGHQ", "xfl": {"minFL": 0, "maxFL": 280}},
+  {"fix": "NOZHU", "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": "EGHQ", "xfl": {"minFL": 0, "maxFL": 280}},
+  {"fix": "REVTU", "routes": ["REVTU-BOLRO", "BOLRO-REVTU", "UPALO-REVTU", "REVTU-UPALO", "REVTU-ODREP", "ODREP-REVTU", "REVTU-ORIST", "ORIST-REVTU"], "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": ["EGLF", "EGHL", "EGLK", "EGTF", "EGVO", "EGTD", "EGTK"], "xfl": {"minFL": 0, "maxFL": 280}},
+  {"fix": "NOZHU", "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": ["EGGD", "EGFF", "EGSY", "EGBJ"], "xfl": {"minFL": 0, "maxFL": 300}},
+  {"fix": "NOZHU", "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": ["EGLL", "EGKK"], "xfl": {"minFL": 0, "maxFL": 340}},
+  {"fix": "REVTU", "routes": ["REVTU-BOLRO", "BOLRO-REVTU", "UPALO-REVTU", "REVTU-UPALO", "REVTU-ODREP", "ODREP-REVTU", "REVTU-ORIST", "ORIST-REVTU"], "givingSector": "LFRR*", "receivingSector": "EGTT*", "ades": ["EGLL", "EGWU", "EGBJ", "EGDL", "EGVN", "EGVA", "EGKK"], "xfl": {"minFL": 0, "maxFL": 340}},
+  // Non automatise | p. PDF 16 | N862, N90 | SKESO | FL220/FL240 | ARR EGTE | allocation conditionnelle ou non continue
+  // Non automatise | p. PDF 16 | N862, N90 | SKESO | FL200 | On coordination only | condition additionnelle
+
+  // LOA-LECM-LFRR_EN_v8_1 | 3.2.2 | LFRR ACC to LECM ACC
+  {"fix": "BALDA", "givingSector": "LFRR*", "receivingSector": "LECM*", "ades": "LEAS", "xfl": 250},
+  {"fix": "ATLEN", "givingSector": "LFRR*", "receivingSector": "LECM*", "ades": "LEAS", "xfl": 250},
+  {"fix": "DELOG", "givingSector": "LFRR*", "receivingSector": "LECM*", "ades": ["LEPP", "LERJ"], "xfl": 270},
+  {"fix": "NENEM", "givingSector": "LFRR*", "receivingSector": "LECM*", "ades": ["LEPP", "LERJ"], "xfl": 270},
+  {"fix": "DELOG", "givingSector": "LFRR*", "receivingSector": "LECM*", "ades": ["LEBB", "LEXJ", "LEVT", "LEBG", "LFBZ"], "xfl": 210},
+  {"fix": "NENEM", "givingSector": "LFRR*", "receivingSector": "LECM*", "ades": ["LEBB", "LEXJ", "LEVT", "LEBG", "LFBZ"], "xfl": 210},
+
+  // LOA-LFBB-LFRR_EN_v8 | 3.2.2 | LFRR ACC to LFBB ACC
+  {"fix": "KETEX", "routes": ["KOTAP-KETEX", "KETEX-KOTAP"], "givingSector": "LFRR*", "receivingSector": "LFBB*", "ades": ["LFLC", "LFLV", "LFLO", "LFLN"], "xfl": 310},
+  {"fix": "DISAK", "routes": ["DEKOD-DISAK", "DISAK-DEKOD"], "givingSector": "LFRR*", "receivingSector": "LFBB*", "ades": "LFBL", "xfl": 310},
+  {"fix": "SOPIL", "routes": ["AMB-SOPIL", "SOPIL-AMB"], "givingSector": "LFRR*", "receivingSector": "LFBB*", "ades": ["LFBD", "LFBE", "LFBC", "LFBG", "LFBS", "LFCH", "LFCY", "LFDI", "LFSL"], "xfl": 330},
+  {"fix": "TUPAR", "routes": ["LUGEN-TUPAR", "TUPAR-LUGEN"], "givingSector": "LFRR*", "receivingSector": "LFBB*", "ades": ["LFBO", "LFBF", "LFBR", "LFCI", "LFCK", "LFCL", "LFCQ", "LFCX", "LFDB", "LFDJ", "LFMK", "LFMW", "LFBA", "LFCR"], "xfl": 350},
+  {"fix": "TUPAR", "routes": ["LUGEN-TUPAR", "TUPAR-LUGEN"], "givingSector": "LFRR*", "receivingSector": "LFBB*", "adep": ["LFRN", "LFOV"], "xfl": 310},
+  {"fix": "TUPAR", "routes": ["LUGEN-TUPAR", "TUPAR-LUGEN"], "givingSector": "LFRR*", "receivingSector": "LFBB*", "ades": ["LFBD", "LFBE", "LFBC", "LFBS", "LFBX", "LFCH", "LFDI", "LFBM"], "xfl": 290},
+  {"fix": "TUPAR", "routes": "TUPAR-DIDRU", "givingSector": "LFRR*", "receivingSector": "LFBB*", "adep": ["LFJR", "LFRS", "LFEA", "LFFI", "LFRE", "LFRZ", "LFRI", "LFEY", "LFFK", "LFJB", "LFOO", "LFOU"], "xfl": 250},
+  {"fix": "TUPAR", "routes": "TUPAR-CNA", "givingSector": "LFRR*", "receivingSector": "LFBB*", "adep": ["LFJR", "LFRS", "LFEA", "LFFI", "LFRE", "LFRZ", "LFRI", "LFEY", "LFFK", "LFJB", "LFOO", "LFOU"], "xfl": 230},
+  {"fix": "GALOF", "givingSector": "LFRR*", "receivingSector": "LFBB*", "ades": ["LFCR", "LFBF", "LFBO", "LFBR", "LFCI", "LFCK", "LFCL", "LFCQ", "LFCX", "LFDB", "LFDG", "LFDJ", "LFIR", "LFIT", "LFMG", "LFMK", "LFMW"], "xfl": 370},
+  {"fix": "GALOF", "givingSector": "LFRR*", "receivingSector": "LFBB*", "ades": ["LFBD", "LFBE"], "xfl": 290},
+
+  // LOA-LFEE-LFRR_EN_v4 | 3.2.2 | LFRR ACC to LFEE ACC
+  {"fix": "BAZOS", "routes": ["PODEM-BAZOS-BELDI", "PODEM-BAZOS-SOMIL", "PODEM-BAZOS-LUMIL"], "givingSector": "LFRR*", "receivingSector": "LFEE*", "ades": ["EBAM", "EBAW", "EBBE", "EBBL", "EBBR", "EBBT", "EBBX", "EBBY", "EBCF", "EBCI", "EBCV", "EBDT", "EBFN", "EBFS", "EBGB", "EBGG", "EBHN", "EBKH", "EBKT", "EBLE", "EBLG", "EBMB", "EBML", "EBMO", "EBNM", "EBOS", "EBSG", "EBSH", "EBSL", "EBSP", "EBST", "EBSU", "EBTN", "EBTX", "EBTY", "EBUL", "EBWE", "EBZH", "EBZR", "EBZW", "EHBD", "EHBK", "EHGR", "EHSE", "EHVK", "EHWO"], "xfl": 340},
+  {"fix": "TSU", "routes": ["TSU-LEQOS-CTL", "TSU-OQQAL-RANUX", "TSU-OQQAL-SUIPE"], "givingSector": "LFRR*", "receivingSector": "LFEE*", "ades": ["EDDK", "EDGS", "EDKB", "EDKL", "ETNG", "ETNN"], "xfl": 340},
+  {"fix": "TSU", "routes": ["TSU-LEQOS-CTL", "TSU-OQQAL-RANUX", "TSU-OQQAL-SUIPE"], "givingSector": "LFRR*", "receivingSector": "LFEE*", "ades": ["EBLG", "EBSP", "EDDR", "EDFH", "EDLE", "EDLM", "EDLN", "EDRK", "EDRT", "EDRZ", "EDSB", "EHBD", "EHBK", "EHGR", "EHSE", "EHVK", "EHWO", "ETAD", "ETAR", "ETSB", "LFJL", "ELLX"], "xfl": 320},
+  {"fix": "POGZI", "routes": "TEPRI-POGZI-GELTA", "givingSector": "LFRR*", "receivingSector": "LFEE*", "ades": ["EDDR", "EDFH", "EDLN", "EDRT", "EDRZ", "EDSB", "EDTL", "ETAD", "ETAR", "ETSB", "LFGA", "LFGB", "LFQM", "LFSB", "LFSG", "LFSM", "LFSN", "LFST", "LSZB"], "xfl": 350},
+
+  // LOA-LFFF-LFRR_EN_v9 | 3.2.2 | LFRR ACC to LFFF ACC
+  {"fix": "OBATO", "routes": ["ANG-OBATO", "OBATO-ANG", "OBATO-RONAX", "RONAX-OBATO"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "adep": ["LFRS", "LFRZ"], "ades": ["LFAC", "LFAQ", "LFAT", "LFAV", "LFAY", "LFQQ", "LFQO", "LFQT", "EBCV", "EBKT", "LFOK", "LFQA", "LFQB", "LFLA"], "xfl": 280},
+  {"fix": "INGOR", "routes": ["INGOR-LUKIP", "LUKIP-INGOR", "UVSUV-INGOR", "INGOR-UVSUV"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "ades": "LFPG", "xfl": 280},
+  {"fix": "INGOR", "routes": ["INGOR-PESUK", "PESUK-INGOR"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "ades": ["LFPT", "LFPB"], "xfl": 280},
+  {"fix": "INGOR", "routes": ["INGOR-PESUK", "PESUK-INGOR"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "ades": "LFOB", "xfl": 260},
+  {"fix": "GALBO", "routes": ["EKRAS-GALBO", "GALBO-EKRAS", "LGL-GALBO", "GALBO-LGL"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "ades": ["LFAI", "LFPM", "LFPN", "LFPO", "LFPV"], "xfl": 200},
+  {"fix": "OBATO", "routes": ["ANG-OBATO", "OBATO-ANG", "OBATO-RONAX", "RONAX-OBATO"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "ades": "LFRG", "xfl": 240},
+  {"fix": "OBATO", "routes": ["ANG-OBATO", "OBATO-ANG", "OBATO-RONAX", "RONAX-OBATO"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "adep": ["LFRN", "LFRD", "LFRT"], "xfl": 220},
+  {"fix": "OBATO", "routes": ["ARDOD-OBATO", "OBATO-ARDOD", "OBATO-RONAX", "RONAX-OBATO"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "ades": ["LFOB", "LFPT"], "xfl": 260},
+  {"fix": "ANG", "routes": ["ANG-TEMTO", "TEMTO-ANG", "NTS-ANG", "ANG-NTS"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "ades": ["LFPG", "LFPB"], "xfl": 300},
+  {"fix": "ANG", "routes": ["ANG-DEKJA", "DEKJA-ANG", "KURIS-ANG", "ANG-KURIS"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "ades": ["LFPO", "LFPN", "LFPV", "LFAI", "LFPM"], "xfl": 280},
+  {"fix": "PEKIM", "routes": ["RESMI-PEKIM", "PEKIM-RESMI"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "ades": "LFSD", "xfl": 310},
+  {"fix": "ETRAT", "routes": ["ETRAT-DVL", "DVL-ETRAT", "SITET-ETRAT", "ETRAT-SITET"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "ades": ["LFPO", "LFPN", "LFPV", "LFPM", "LFAI", "LFOT", "LFBI", "LFBL", "LFBU", "LFBX", "LFLX", "LFJR", "LFOJ", "LFRM"], "xfl": {"minFL": 0, "maxFL": 270}},
+  {"fix": "VANAD", "routes": ["BENAR-VANAD", "VANAD-BENAR", "VANAD-AMB", "AMB-VANAD"], "givingSector": "LFRR*", "receivingSector": "LFFF*", "ades": ["LFPO", "LFPN", "LFPV", "LFPM", "LFAI", "LFOT", "LFBI", "LFBL", "LFBU", "LFBX", "LFLX", "LFJR", "LFOJ", "LFRM"], "xfl": {"minFL": 0, "maxFL": 270}}
+  // Non automatise | p. PDF 16 | UN491 | GALBO | FL270 | On coordination ARR Lille Group EBCV EBKT LFOK LFQA LFQB LFLA | condition additionnelle
+  // Non automatise | p. PDF 16 | UZ57 | LATGO | FL260 | ARR LFPG (if TRA8 not active) | activation TRA8
+  // Non automatise | p. PDF 16 | UN874 | VANAD | FL300 | ARR Lille Group EBCV EBKT | activation TRA8B à vérifier
+]

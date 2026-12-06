@@ -1,0 +1,11 @@
+[
+
+  // LOA-LIRR-LFMM_EN_v7 | 3.2.1 | LIRR ACC to LFMM ACC
+  {"fix": "DOBIM", "givingSector": "LIRR*", "receivingSector": "LFMM*", "ades": ["LFMN", "LFMD", "LFMF", "LFTZ"], "xfl": 340},
+  {"fix": "MIRSA", "givingSector": "LIRR*", "receivingSector": "LFMM*", "ades": ["LFMC", "LFTF", "LFTH"], "xfl": 340},
+  {"fix": "MOULE", "routes": ["BTA-MOULE", "MOULE-BTA", "MOULE-XOPTA", "XOPTA-MOULE"], "givingSector": "LIRR*", "receivingSector": "LFMM*", "ades": ["LFKJ", "LFKO", "LFKF"], "xfl": 190},
+  {"fix": "MADKA", "givingSector": "LIRR*", "receivingSector": "LFMM*", "ades": ["LFMN", "LFMD", "LFTZ"], "xfl": 340},
+  {"fix": "OKIVA", "givingSector": "LIRR*", "receivingSector": "LFMM*", "adep": "LIEO", "xfl": 220},
+  {"fix": "CORSI", "givingSector": "LIRR*", "receivingSector": "LFMM*", "ades": ["LFMN", "LFMD", "LFTZ"], "xfl": 340},
+  {"fix": "GOPAT", "givingSector": "LIRR*", "receivingSector": "LFMM*", "adep": "LIEA", "xfl": 220}
+]

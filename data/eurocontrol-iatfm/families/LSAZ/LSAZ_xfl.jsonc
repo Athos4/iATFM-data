@@ -1,0 +1,7 @@
+[
+
+  // LOA-LSAZ-LFEE_EN_v6 | 3.2.1 | LSAZ ACC to LFEE ACC
+  // Non automatise | p. PDF 16 | Free Route Airspace | TORPA MOROK | FL240; RFL if RFL<235 | DEP LSMD LSZH | allocation conditionnelle ou non continue
+  // Non automatise | p. PDF 16 | Free Route Airspace | HOC | FL320; RFL if RFL<315 | MAX FL for traffic ARR EDDR EDRZ ELLX LFGJ LFJL LFLH LFQM LFSD LFSG LFSI LFSN LFSO LFSX | allocation conditionnelle ou non continue
+  // Non automatise | p. PDF 16 | Free Route Airspace | HOC | FL280; RFL if RFL<275 | MAX FL for traffic DEP LSMA LSME LSMM LSZB LSZC LSZG LSZM LSZR EDNY EDTD EDTM EDDS EDSB EDT* | allocation conditionnelle ou non continue
+]

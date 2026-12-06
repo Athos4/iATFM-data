@@ -1,0 +1,9 @@
+[
+
+  // LOA-EBBU-LFEE_EN_v6 | 3.2.1 | EBBU to LFEE ACC
+  // Non automatise | p. PDF 16 | N852 | SUTAL | FL230 | ARR EDTD EDDS EDTF EDJA LSZR DEP EDFH | portée respective des conditions ARR et DEP à confirmer
+
+  // LOA-EBBU-LFFF_EN_v6 | 3.2.1 | EBBU ACC to LFFF ACC
+  {"fix": "IDOKO", "routes": ["CIV-IDOKO", "IDOKO-CIV", "IDOKO-MATIX", "MATIX-IDOKO"], "givingSector": "EBBU*", "receivingSector": "LFFF*", "ades": ["LFLA", "LFOC", "LFOJ", "LFOZ", "LFOX", "LFQB"], "xfl": 190}
+  // Non automatise | p. PDF 11 | (U)N872 | MEDIL | FL240 | DEP Brussels TMA | niveau au COP différent du niveau autorisé
+]

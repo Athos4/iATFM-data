@@ -1,0 +1,13 @@
+[
+
+  // LOA-EDYY-LFEE_EN_v1 | 3.2.1 | EDYY UAC to LFEE ACC
+  {"fix": "GTQ", "givingSector": "EDYY*", "receivingSector": "LFEE*", "ades": ["EDNL", "ETHL"], "xfl": 350},
+  {"fix": "GTQ", "givingSector": "EDYY*", "receivingSector": "LFEE*", "ades": ["LFHJ", "LFHN", "LFHS", "LFHU", "LFHV", "LFHW", "LFKA", "LFKL", "LFKX", "LFKY", "LFLB", "LFLE", "LFLG", "LFLI", "LFLJ", "LFLL", "LFLM", "LFLP", "LFLS", "LFLU", "LFLY", "LFMH", "LFXA", "LFHM", "LSGG", "LSGP", "LSGL", "LSGC", "LSGS"], "xfl": 330},
+  {"fix": "GTQ", "givingSector": "EDYY*", "receivingSector": "LFEE*", "ades": ["LFSD", "LFGJ", "LSZH", "LSMD", "LSZB", "LSZC", "LSZG", "LSMA", "LSME", "LSGK", "LSMP", "LSMF"], "xfl": 310},
+  {"fix": "GTQ", "givingSector": "EDYY*", "receivingSector": "LFEE*", "ades": "LFSB", "xfl": 290},
+
+  // LOA-EDYY-LFFF_EN_v1 | 3.2.1 | EDYY UAC to LFFF ACC
+  {"fix": "MOPIL", "routes": ["NILEM-MOPIL", "DELOM-MOPIL"], "givingSector": "EDYY*", "receivingSector": "LFFF*", "ades": ["LFPB", "LFPG", "LFPN", "LFPV", "LFPO", "LFPT"], "xfl": 250},
+  {"fix": "RAPOR", "routes": ["KUDIN-RAPOR", "TOLVU-RAPOR"], "givingSector": "EDYY*", "receivingSector": "LFFF*", "ades": ["LFPB", "LFPG", "LFPN", "LFPV", "LFPO", "LFPT", "LFOB", "LFLA", "LFOC", "LFOJ", "LFOX", "LFOZ", "LFPM"], "xfl": 280},
+  {"fix": "RAPOR", "routes": ["KUDIN-RAPOR", "TOLVU-RAPOR"], "givingSector": "EDYY*", "receivingSector": "LFFF*", "ades": ["LFQA", "LFQB", "LFOK"], "xfl": 260}
+]

@@ -1,0 +1,7 @@
+[
+
+  // LOA-EDGG-LFEE_EN_v4 | 3.2.1 | EDGG/EDUU ACC to LFEE ACC
+  {"fix": "LUPEN", "routes": "DENEL-LUPEN-OBORN", "givingSector": "EDGG*", "receivingSector": "LFEE*", "adep": "EDDM", "ades": ["LFPG", "LFPB"], "xfl": 340},
+  {"fix": "VABEN", "routes": "ANEKI-VABEN-OBORN", "givingSector": "EDGG*", "receivingSector": "LFEE*", "adep": "EDDF", "xfl": 230},
+  {"fix": "LUPEN", "routes": "DENEL-LUPEN-OBORN", "givingSector": "EDGG*", "receivingSector": "LFEE*", "adep": ["EDFM", "ETAR", "EDRY"], "xfl": 240}
+]

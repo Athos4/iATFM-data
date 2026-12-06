@@ -1,0 +1,24 @@
+[
+
+  // LOA-LECB-LFBB_EN_v7_1 | 3.2.1 | LECB ACC to LFBB ACC
+  {"fix": "GIROM", "givingSector": "LECB*", "receivingSector": "LFBB*", "adep": ["LEBL", "LERS"], "ades": "LFBA", "xfl": 300},
+  {"fix": "ANETO", "givingSector": "LECB*", "receivingSector": "LFBB*", "adep": ["LEZG", "LEHC"], "xfl": 260},
+  {"fix": "GIROM", "givingSector": "LECB*", "receivingSector": "LFBB*", "ades": ["LFBC", "LFBD", "LFBE", "LFBG", "LFBS", "LFBX", "LFCH", "LFCY", "LFDI"], "xfl": 340},
+  {"fix": "GIROM", "givingSector": "LECB*", "receivingSector": "LFBB*", "ades": "LFBA", "xfl": 320},
+  {"fix": "GIROM", "givingSector": "LECB*", "receivingSector": "LFBB*", "adep": ["LEDA", "LESU"], "xfl": 240},
+  {"fix": "GIROM", "givingSector": "LECB*", "receivingSector": "LFBB*", "ades": ["LFBF", "LFBO", "LFBR", "LFCI", "LFCK", "LFCL", "LFCQ", "LFCX", "LFDB", "LFDG", "LFDJ", "LFIR", "LFIT", "LFMG", "LFMK", "LFMW", "LFBP", "LFBT", "LFCN", "LFDH"], "xfl": 200},
+  {"fix": "RUTIP", "givingSector": "LECB*", "receivingSector": "LFBB*", "adep": "LERS", "xfl": 300},
+  {"fix": "OLOXO", "givingSector": "LECB*", "receivingSector": "LFBB*", "adep": "LEBL", "xfl": 320},
+  {"fix": "OLOXO", "givingSector": "LECB*", "receivingSector": "LFBB*", "adep": "LESU", "xfl": 240},
+  {"fix": "NATPI", "givingSector": "LECB*", "receivingSector": "LFBB*", "adep": ["LEBL", "LERS"], "xfl": 320},
+  // Non automatise | p. PDF 10 | Free Route Airspace | GEANT | FL200 | DEP LEGE with RFL>195 | condition géographique ou opérationnelle
+
+  // LOA-LECB-LFMM_EN_v7_1 | 3.2.1 | LECB ACC to LFMM ACC
+  {"fix": "DIBER", "givingSector": "LECB*", "receivingSector": "LFMM*", "adep": ["LEBL", "LEDA", "LERS", "LELL"], "ades": ["LFMT", "LFMU", "LFNG", "LFML", "LFMA", "LFMO", "LFMQ", "LFMV", "LFMY", "LFNE", "LFNF", "LFNT", "LFHO", "LFME", "LFMI", "LFMS", "LFTW", "LFTH", "LFMC", "LFTF"], "xfl": 300},
+  {"fix": "DIBER", "givingSector": "LECB*", "receivingSector": "LFMM*", "ades": ["LFMN", "LFMD", "LFTZ", "LFMF"], "xfl": 340},
+  {"fix": "DIBER", "givingSector": "LECB*", "receivingSector": "LFMM*", "adep": "LEGE", "xfl": 280},
+  {"fix": "LUMAS", "givingSector": "LECB*", "receivingSector": "LFMM*", "ades": ["LFMT", "LFMU", "LFNG", "LFML", "LFMA", "LFMO", "LFMQ", "LFMV", "LFMY", "LFNE", "LFNF", "LFNT", "LFHO", "LFME", "LFMI", "LFMS", "LFTW", "LFTH", "LFMC", "LFTF", "LFMN", "LFMD", "LFTZ", "LFMF"], "xfl": 300},
+  {"fix": "ISTER", "givingSector": "LECB*", "receivingSector": "LFMM*", "adep": "LEPA", "xfl": 340},
+  {"fix": "MORSS", "givingSector": "LECB*", "receivingSector": "LFMM*", "adep": "LEPA", "xfl": 340}
+  // Non automatise | p. PDF 9 | N855 KANIG A27 | KANIG | FL130 | DEP LEGE | RFL et minimum au COP
+]

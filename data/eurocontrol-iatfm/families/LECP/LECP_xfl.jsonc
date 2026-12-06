@@ -1,0 +1,6 @@
+[
+
+  // LOA-LECB-LFMM_EN_v7_1 | 3.2.3 | LECP ACC to LFMM ACC
+  {"fix": "ISTER", "routes": "MHN-ISTER-LUNOR", "givingSector": "LECP*", "receivingSector": "LFMM*", "adep": "LEMH", "xfl": 180},
+  {"fix": "MORSS", "routes": "MHN-MORSS-RIPAL", "givingSector": "LECP*", "receivingSector": "LFMM*", "adep": "LEMH", "xfl": 180}
+]

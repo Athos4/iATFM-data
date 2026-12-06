@@ -1,0 +1,28 @@
+[
+
+  // LOA-LECM-LFBB_EN_v7 | 3.2.1 | LECM ACC to LFBB ACC
+  {"fix": "TOPTU", "givingSector": "LECM*", "receivingSector": "LFBB*", "adep": "LEZG", "ades": ["LFBO", "LFMK", "LFCR", "LFBA"], "xfl": 280},
+  {"fix": "DONOS", "givingSector": "LECM*", "receivingSector": "LFBB*", "adep": ["LEPP", "LERJ"], "xfl": 160},
+  {"fix": "URUNA", "givingSector": "LECM*", "receivingSector": "LFBB*", "adep": "LEZG", "xfl": 320},
+  {"fix": "URUNA", "givingSector": "LECM*", "receivingSector": "LFBB*", "ades": ["LFBD", "LFBE", "LFBC"], "xfl": 280},
+  {"fix": "URUNA", "givingSector": "LECM*", "receivingSector": "LFBB*", "adep": "LEXJ", "xfl": 260},
+  {"fix": "URUNA", "givingSector": "LECM*", "receivingSector": "LFBB*", "ades": ["LFBT", "LFBP", "LFBM"], "xfl": 240},
+  {"fix": "URUNA", "givingSector": "LECM*", "receivingSector": "LFBB*", "adep": ["LEVT", "LEBB", "LEBG"], "xfl": 220},
+  {"fix": "URUNA", "givingSector": "LECM*", "receivingSector": "LFBB*", "adep": ["LEPP", "LERJ"], "xfl": 160},
+  {"fix": "LUSEM", "givingSector": "LECM*", "receivingSector": "LFBB*", "adep": "LEZG", "xfl": 320},
+  {"fix": "LUSEM", "givingSector": "LECM*", "receivingSector": "LFBB*", "adep": "LEXJ", "xfl": 260},
+  {"fix": "LUSEM", "givingSector": "LECM*", "receivingSector": "LFBB*", "adep": ["LEVT", "LEBB", "LEBG"], "xfl": 220},
+  {"fix": "LATEK", "givingSector": "LECM*", "receivingSector": "LFBB*", "adep": ["LEVT", "LEBB", "LEBG", "LEXJ"], "xfl": 300},
+
+  // LOA-LECM-LFRR_EN_v8_1 | 3.2.1 | LECM ACC to LFRR ACC
+  {"fix": "KORUL", "givingSector": "LECM*", "receivingSector": "LFRR*", "adep": "LEAS", "xfl": 300},
+  {"fix": "LOTEE", "givingSector": "LECM*", "receivingSector": "LFRR*", "adep": "LEAS", "xfl": 240},
+  {"fix": "DELOG", "givingSector": "LECM*", "receivingSector": "LFRR*", "adep": ["LEPP", "LERJ"], "xfl": 260},
+  {"fix": "NENEM", "givingSector": "LECM*", "receivingSector": "LFRR*", "adep": ["LEPP", "LERJ"], "xfl": 260},
+  {"fix": "POPUL", "givingSector": "LECM*", "receivingSector": "LFRR*", "adep": ["LEPP", "LERJ"], "xfl": 260},
+  {"fix": "BELEN", "givingSector": "LECM*", "receivingSector": "LFRR*", "adep": ["LEPP", "LERJ"], "xfl": 260},
+  {"fix": "DELOG", "givingSector": "LECM*", "receivingSector": "LFRR*", "adep": ["LEBB", "LEXJ", "LEVT", "LEBG", "LFBZ"], "xfl": 200},
+  {"fix": "NENEM", "givingSector": "LECM*", "receivingSector": "LFRR*", "adep": ["LEBB", "LEXJ", "LEVT", "LEBG", "LFBZ"], "xfl": 200},
+  {"fix": "POPUL", "givingSector": "LECM*", "receivingSector": "LFRR*", "adep": ["LEBB", "LEXJ", "LEVT", "LEBG", "LFBZ"], "xfl": 200},
+  {"fix": "BELEN", "givingSector": "LECM*", "receivingSector": "LFRR*", "adep": ["LEBB", "LEXJ", "LEVT", "LEBG", "LFBZ"], "xfl": 200}
+]
