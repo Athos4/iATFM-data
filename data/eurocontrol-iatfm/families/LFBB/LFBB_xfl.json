@@ -1,28 +1,39 @@
 [
-  { "fix": "UVELI", "routes": "SECHE-UVELI-CNA", "givingSector": "LFBBX*", "receivingSector": "LFBBR*", "ades": ["LFRI", "LFRS", "LFRZ"], "xfl": 340 },
+  //Interne LFBB
+  { "fix": , "routes": "SECHE-UVELI-CNA", "givingSector": "LFBBX*", "receivingSector": "LFBBR*", "ades": ["LFRI", "LFRS", "LFRZ"], "xfl": 340 },
 
-  { "fix": "VAVIX", "routes": ["VAVIX-CNA", "VAVIX-POI", "VAVIX-ADABI", "VAVIX-TUDRA"], "givingSector": "LFBBZ*", "receivingSector": "LFBBR*", "ades": ["LFRI", "LFRS", "LFRM", "LFOT"], "xfl": 340 },
+  { "fix": , "routes": ["VAVIX-CNA", "VAVIX-POI", "VAVIX-ADABI", "VAVIX-TUDRA"], "givingSector": "LFBBZ*", "receivingSector": "LFBBR*", "ades": ["LFRI", "LFRS", "LFRM", "LFOT"], "xfl": 340 },
 
-  { "fix": "CHALA", "routes": "LACOU-CHALA-CNA", "givingSector": "LFBBX*", "receivingSector": "LFBBR*", "adep": "LFBO", "xfl": 300 },
+  { "fix": , "routes": "LACOU-CHALA-CNA", "givingSector": "LFBBX*", "receivingSector": "LFBBR*", "adep": "LFBO", "xfl": 300 },
 
-  { "fix": "FISTO", "routes": ["FISTO-POI-PEPAX", "FISTO-PERIG-ADABI", "FISTO-PERIG-TUDRA"], "givingSector": "LFBBX*", "receivingSector": "LFBBR*", "adep": "LFBO", "xfl": 340 },
+  { "fix": , "routes": ["FISTO-POI-PEPAX", "FISTO-PERIG-ADABI", "FISTO-PERIG-TUDRA"], "givingSector": "LFBBX*", "receivingSector": "LFBBR*", "adep": "LFBO", "xfl": 340 },
 
-  { "fix": "PERIG", "routes": ["PERIG-POI", "PERIG-LMG"], "givingSector": "LFBBX*", "receivingSector": "LFBBR*", "ades": ["LFOT", "LFLX"], "xfl": 280 },
+  { "fix": , "routes": ["PERIG-POI", "PERIG-LMG"], "givingSector": "LFBBX*", "receivingSector": "LFBBR*", "ades": ["LFOT", "LFLX"], "xfl": 280 },
 
-  { "fix": "VAVIX", "routes": ["TUPAR-CNA-VAVIX", "UVELI-OSMOB-VAVIX"], "givingSector": "LFBBR*", "receivingSector": "LFBBZ*", "ades": ["LFBZ", "LESO"], "xfl": 290 },
+  { "fix": , "routes": ["TUPAR-CNA-VAVIX", "UVELI-OSMOB-VAVIX"], "givingSector": "LFBBR*", "receivingSector": "LFBBZ*", "ades": ["LFBZ", "LESO"], "xfl": 290 },
 
-  { "fix": "SECHE", "routes": "CNA-UVELI-SECHE", "givingSector": "LFBBR*", "receivingSector": "LFBBX*", "ades": "LFMU", "xfl": 350 },
-  { "fix": "SECHE", "routes": "CNA-UVELI-SECHE", "givingSector": "LFBBR*", "receivingSector": "LFBBX*", "ades": ["LFBT", "LFBP", "LFMK"], "xfl": 330 },
-  { "fix": "SECHE", "routes": "CNA-UVELI-SECHE", "givingSector": "LFBBR*", "receivingSector": "LFBBX*", "ades": "LFBO", "xfl": 290 },
+  { "fix": , "routes": "CNA-UVELI-SECHE", "givingSector": "LFBBR*", "receivingSector": "LFBBX*", "ades": "LFMU", "xfl": 350 },
+  { "fix": , "routes": "CNA-UVELI-SECHE", "givingSector": "LFBBR*", "receivingSector": "LFBBX*", "ades": ["LFBT", "LFBP", "LFMK"], "xfl": 330 },
+  { "fix": , "routes": "CNA-UVELI-SECHE", "givingSector": "LFBBR*", "receivingSector": "LFBBX*", "ades": "LFBO", "xfl": 290 },
 
-  { "fix": "NARAK", "routes": ["BALAN-EVPOK-NARAK", "GUERE-EVPOK-NARAK", "LMG-EVPOK-NARAK"], "givingSector": "LFBBL*", "receivingSector": "LFBBX*", "ades": ["LFBP", "LFBT", "LFMU"], "xfl": 350 },
-  { "fix": "NARAK", "routes": ["BALAN-EVPOK-NARAK", "GUERE-EVPOK-NARAK", "LMG-EVPOK-NARAK"], "givingSector": "LFBBL*", "receivingSector": "LFBBX*", "ades": "LFMK", "xfl": 330 },
-  { "fix": "NARAK", "routes": ["BALAN-EVPOK-NARAK", "GUERE-EVPOK-NARAK", "LMG-EVPOK-NARAK"], "givingSector": "LFBBL*", "receivingSector": "LFBBX*", "ades": "LFBO", "xfl": 290 },
+  { "fix": , "routes": ["BALAN-EVPOK-NARAK", "GUERE-EVPOK-NARAK", "LMG-EVPOK-NARAK"], "givingSector": "LFBBL*", "receivingSector": "LFBBX*", "ades": ["LFBP", "LFBT", "LFMU"], "xfl": 350 },
+  { "fix": , "routes": ["BALAN-EVPOK-NARAK", "GUERE-EVPOK-NARAK", "LMG-EVPOK-NARAK"], "givingSector": "LFBBL*", "receivingSector": "LFBBX*", "ades": "LFMK", "xfl": 330 },
+  { "fix": , "routes": ["BALAN-EVPOK-NARAK", "GUERE-EVPOK-NARAK", "LMG-EVPOK-NARAK"], "givingSector": "LFBBL*", "receivingSector": "LFBBX*", "ades": "LFBO", "xfl": 290 },
 
-  { "fix": "NARAK", "routes": "LERGA-MINSO-NARAK", "givingSector": "LFBBT*", "receivingSector": "LFBBX*", "ades": ["LFBZ", "LESO"], "xfl": 350 },
-  { "fix": "NARAK", "routes": "LERGA-MINSO-NARAK", "givingSector": "LFBBT*", "receivingSector": "LFBBX*", "ades": ["LFBD", "LFBE", "LFBP", "LFBT"], "xfl": 330 },
-  { "fix": "NARAK", "routes": "LERGA-MINSO-NARAK", "givingSector": "LFBBT*", "receivingSector": "LFBBX*", "ades": ["LFBO", "LFMK"], "xfl": 290 },
+  { "fix": , "routes": "LERGA-MINSO-NARAK", "givingSector": "LFBBT*", "receivingSector": "LFBBX*", "ades": ["LFBZ", "LESO"], "xfl": 350 },
+  { "fix": , "routes": "LERGA-MINSO-NARAK", "givingSector": "LFBBT*", "receivingSector": "LFBBX*", "ades": ["LFBD", "LFBE", "LFBP", "LFBT"], "xfl": 330 },
+  { "fix": , "routes": "LERGA-MINSO-NARAK", "givingSector": "LFBBT*", "receivingSector": "LFBBX*", "ades": ["LFBO", "LFMK"], "xfl": 290 },
 
-  { "fix": "MEN", "routes": "ADEKA-MOKDI-MEN", "givingSector": "LFBBT*", "receivingSector": "LFBBH*", "ades": ["LFMZ", "LFMU"], "xfl": 290 },
-  { "fix": "MEN", "routes": "ADEKA-MOKDI-MEN", "givingSector": "LFBBT*", "receivingSector": "LFBBH*", "ades": ["LFMT", "LFMI", "LFTW"], "xfl": 250 }
+  { "fix": , "routes": "ADEKA-MOKDI-MEN", "givingSector": "LFBBT*", "receivingSector": "LFBBH*", "ades": ["LFMZ", "LFMU"], "xfl": 290 },
+  { "fix": , "routes": "ADEKA-MOKDI-MEN", "givingSector": "LFBBT*", "receivingSector": "LFBBH*", "ades": ["LFMT", "LFMI", "LFTW"], "xfl": 250 }
+
+  //Vers Paris
+
+  //Vers Brest
+
+  //Vers Marseille
+
+  //Vers Madrid
+
+  //Vers Barelone
 ]
