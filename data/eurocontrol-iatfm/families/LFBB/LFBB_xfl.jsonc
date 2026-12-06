@@ -25,9 +25,24 @@
   { "fix": null, "routes": "LERGA-MINSO-NARAK", "givingSector": "LFBBT*", "receivingSector": "LFBBX*", "ades": ["LFBO", "LFMK"], "xfl": 290 },
 
   { "fix": null, "routes": "ADEKA-MOKDI-MEN", "givingSector": "LFBBT*", "receivingSector": "LFBBH*", "ades": ["LFMZ", "LFMU"], "xfl": 290 },
-  { "fix": null, "routes": "ADEKA-MOKDI-MEN", "givingSector": "LFBBT*", "receivingSector": "LFBBH*", "ades": ["LFMT", "LFMI", "LFTW"], "xfl": 250 }
+  { "fix": null, "routes": "ADEKA-MOKDI-MEN", "givingSector": "LFBBT*", "receivingSector": "LFBBH*", "ades": ["LFMT", "LFMI", "LFTW"], "xfl": 250 },
 
-  //Vers Paris
+  //Vers Paris — LoA LFBB–LFFF v7, § 3.2.1
+  // A34 / R10 : le tronçon commun SOPIL → AMB franchit la limite FIR.
+  {"fix": null,"routes": "SOPIL-AMB","givingSector": "LFBBLM","receivingSector": "LFFFOT","ades": "LFRM","xfl": 190},
+  {"fix": null,"routes": "SOPIL-AMB","givingSector": "LFBBLM","receivingSector": "LFFFOT","ades": "LFOQ","xfl": 160},
+  // J55 vers Paris. Le transfert particulier vers Nantes pour LFJR (§ 3.2.1.3) est distinct.
+  {"fix": "GINON","routes": "POI-GINON-LUTIL","givingSector": "","receivingSector": "LFFF*","xfl": {"minFL": 0,"maxFL": 105}},
+  // PEPAX : FL290 ou FL270 uniquement après coordination (§ 3.2.1.2).
+  {"fix": "PEPAX","givingSector": "LFBBR*","receivingSector": "LFFFOG","ades": ["LFPG","LFPB"],"xfl": 300},
+  {"fix": "BOKNO","givingSector": "LFBBR*","receivingSector": "LFFFOG","ades": ["LFOE","LFOH","LFOP","LFRG","LFOB","LFPT","LFRK","LFRC","LFAQ"],"xfl": 300},
+  {"fix": "BOKNO","givingSector": "LFBBR*","receivingSector": "LFFFOY","adep": "LFBL","xfl": 260},
+  // BEVOL : FL260 uniquement après coordination (§ 3.2.1.2).
+  {"fix": "BEVOL","givingSector": "LFBBR*","receivingSector": "LFFFOY","ades": ["LFPO","LFPN","LFPV"],"xfl": 280},
+  {"fix": "BEVOL","givingSector": "LFBBR*","receivingSector": "LFFFOT","ades": ["LFPM","LFOC","LFOJ","LFOZ","LFAI"],"xfl": 200},
+  // ENUPA : l’exception FL200 précède le plafond général.
+  {"fix": "ENUPA","givingSector": "LFBBP*","receivingSector": "LFFF*","ades": ["LFOK","LFQA","LFQB","LFLA","LFGJ","LFSD"],"xfl": 200},
+  {"fix": "ENUPA","givingSector": "LFBB*","receivingSector": "LFFF*","xfl": {"minFL": 0,"maxFL": 220}}
 
   //Vers Brest
 
