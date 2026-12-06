@@ -12,35 +12,26 @@
   },
   {
     "id": "LECPGXX",
-    "positionPriority": []
+    "positionPriority": [
+      "LECB_E_CTR",
+      "LECB_CTR"
+    ]
   },
   {
     "id": "LECPIA06",
     "positionPriority": [
-      "LEIB_APP"
+      "LEIB_APP",
+      "LECB_E_CTR",
+      "LECB_CTR"
     ]
   },
   {
     "id": "LECPIA24",
     "positionPriority": [
-      "LEIB_APP"
+      "LEIB_APP",
+      "LECB_E_CTR",
+      "LECB_CTR"
     ]
-  },
-  {
-    "id": "LECPLNX",
-    "positionPriority": []
-  },
-  {
-    "id": "LECPLSX",
-    "positionPriority": []
-  },
-  {
-    "id": "LECPMAX",
-    "positionPriority": []
-  },
-  {
-    "id": "LECPTXX",
-    "positionPriority": []
   },
   {
     "id": "LEIBAPP",
