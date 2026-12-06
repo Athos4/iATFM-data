@@ -19,6 +19,8 @@
     "id": "LFLBTA",
     "positionPriority": [
       "LFLB_APP",
+      "LFLL_E_CTR",
+      "LFLL_APP",
       "LFMM_W_CTR",
       "LFMM_CTR"
     ]
