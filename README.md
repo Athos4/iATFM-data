@@ -28,6 +28,8 @@ Place the file directly in the owning family directory, using the family code in
 
 The file is a JSON array with one object per rule. Only `xfl` is required. For every filter, omitting the field or using `null` or `""` accepts all values.
 
+The identifier filters `fix`, `adep`, `ades`, `givingSector` and `receivingSector` accept either a string or an array of strings. For example, `"ades": ["LFRI", "LFRZ"]` matches either destination. Each populated filter must match. An empty array accepts any identifier.
+
 | Field | Accepted values and meaning |
 | --- | --- |
 | `xfl` | An integer flight level from 0 to 999, or an object with both inclusive bounds, such as `{"minFL": 180, "maxFL": 220}`. Both bounds are integer flight levels and the minimum must be at or below the maximum. |
