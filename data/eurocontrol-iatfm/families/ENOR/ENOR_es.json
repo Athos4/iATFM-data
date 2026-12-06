@@ -5,7 +5,8 @@
       "EEEI_TWR",
       "EETN_APP",
       "EETT_W_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {
@@ -13,7 +14,8 @@
     "positionPriority": [
       "EETN_APP",
       "EETT_W_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {
@@ -21,21 +23,24 @@
     "positionPriority": [
       "EETN_APP",
       "EETT_W_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {
     "id": "EETTE1",
     "positionPriority": [
       "EETT_E_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {
     "id": "EETTE2",
     "positionPriority": [
       "EETT_E_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {
@@ -43,53 +48,62 @@
     "positionPriority": [
       "EETN_APP",
       "EETT_W_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {
     "id": "EETTFIS",
-    "positionPriority": []
+    "positionPriority": [
+      "EVBL_CTR"
+    ]
   },
   {
     "id": "EETTW11",
     "positionPriority": [
       "EETT_W_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {
     "id": "EETTW12",
     "positionPriority": [
       "EETT_W_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {
     "id": "EETTW21",
     "positionPriority": [
       "EETT_W_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {
     "id": "EETTW23",
     "positionPriority": [
       "EETT_W_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {
     "id": "EETTW31",
     "positionPriority": [
       "EETT_W_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {
     "id": "EETTW32",
     "positionPriority": [
       "EETT_W_CTR",
-      "EETT_CTR"
+      "EETT_CTR",
+      "EVBL_CTR"
     ]
   },
   {

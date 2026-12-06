@@ -4,7 +4,8 @@
     "positionPriority": [
       "EVLA_APP",
       "EVRR_W_CTR",
-      "EVRR_CTR"
+      "EVRR_CTR",
+      "EVBL_CTR"
     ]
   },
   {
@@ -12,28 +13,32 @@
     "positionPriority": [
       "EVRA_APP",
       "EVRR_E_CTR",
-      "EVRR_CTR"
+      "EVRR_CTR",
+      "EVBL_CTR"
     ]
   },
   {
     "id": "EVRRES",
     "positionPriority": [
       "EVRR_E_CTR",
-      "EVRR_CTR"
+      "EVRR_CTR",
+      "EVBL_CTR"
     ]
   },
   {
     "id": "EVRRNS",
     "positionPriority": [
       "EVRR_W_CTR",
-      "EVRR_CTR"
+      "EVRR_CTR",
+      "EVBL_CTR"
     ]
   },
   {
     "id": "EVRRSS",
     "positionPriority": [
       "EVRR_W_CTR",
-      "EVRR_CTR"
+      "EVRR_CTR",
+      "EVBL_CTR"
     ]
   }
 ]
