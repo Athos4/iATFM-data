@@ -1,42 +1,60 @@
 [
   {
     "id": "LAAAFIS",
-    "positionPriority": []
+    "positionPriority": [
+      "LAAA_CTR"
+    ]
   },
   {
     "id": "LAAALW1",
-    "positionPriority": []
+    "positionPriority": [
+      "LAAA_CTR"
+    ]
   },
   {
     "id": "LAAALW2",
-    "positionPriority": []
+    "positionPriority": [
+      "LAAA_CTR"
+    ]
   },
   {
     "id": "LAAAMD1",
-    "positionPriority": []
+    "positionPriority": [
+      "LAAA_CTR"
+    ]
   },
   {
     "id": "LAAAMD2",
-    "positionPriority": []
-  },
-  {
-    "id": "LAAATFPS",
-    "positionPriority": []
+    "positionPriority": [
+      "LAAA_CTR"
+    ]
   },
   {
     "id": "LAAATMA",
-    "positionPriority": []
+    "positionPriority": [
+      "LATI_APP",
+      "LAAA_CTR"
+    ]
   },
   {
     "id": "LAAATP1",
-    "positionPriority": []
+    "positionPriority": [
+      "LAAA_U_CTR",
+      "LAAA_CTR"
+    ]
   },
   {
     "id": "LAAAUP1",
-    "positionPriority": []
+    "positionPriority": [
+      "LAAA_U_CTR",
+      "LAAA_CTR"
+    ]
   },
   {
     "id": "LAAAUP2",
-    "positionPriority": []
+    "positionPriority": [
+      "LAAA_U_CTR",
+      "LAAA_CTR"
+    ]
   }
 ]
