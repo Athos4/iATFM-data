@@ -23,10 +23,9 @@
   // Non automatise | p. PDF 13 | A34 | SITET | FL120 max | Non-jet with ARR London TMA after coordination | coordination préalable
 
   // LOA-LFBB-LFFF_EN_v7 | 3.2.2 | LFFF ACC to LFBB ACC
+  {"fix": ["AGOPA", "ERIXU", "LATRA"], "givingSector": "LFFF*", "receivingSector": "LFBB*", "adep": ["LFP*", "LFOB"], "xfl": {"minFL": 0, "maxFL": 290}},
   {"fix": null, "routes": "AMB-SOPIL", "givingSector": "LFFF*", "receivingSector": "LFBB*", "ades": ["LFBH", "LFBL", "LFBN", "LFBU"], "xfl": 190},
   {"fix": "SIQLE", "givingSector": "LFFF*", "receivingSector": "LFBB*", "adep": ["LFOK", "LFLA", "LFQA", "LFQB"], "xfl": 260},
-  // Non automatise | p. PDF 14 | SID AGOPA SID ERIXU SID LATRA | UIR boundary | FL260 | DEP LFPG LFPB LFPT LFOB | départ par SID, limite UIR
-  // Non automatise | p. PDF 14 | SID AGOPA SID ERIXU SID LATRA | UIR boundary | FL250 | DEP LFPO LFPN LFPV | départ par SID, limite UIR
 
   // LOA-LFFF-LFEE_EN_v6 | 3.2.1 | LFFF ACC to LFEE ACC
   {"fix": "GIMER", "routes": "RENSA-GIMER", "givingSector": "LFFF*", "receivingSector": "LFEE*", "adep": ["LFJL", "ELLX", "EBLG", "EDDR", "EDFH", "EDLN", "EDRT", "EDSB", "EHBK", "ETAD", "ETAR", "ETSB"], "xfl": 310},
