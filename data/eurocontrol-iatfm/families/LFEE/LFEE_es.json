@@ -1,17 +1,21 @@
 [
   {
     "id": "LFEEHD",
-    "positionPriority": []
-  },
-  {
-    "id": "LFEEHE",
     "positionPriority": [
       "LFEE_CTR"
     ]
   },
   {
-    "id": "LFEEHH",
+    "id": "LFEEHE",
     "positionPriority": [
+      "LFEE_E_CTR",
+      "LFEE_CTR"
+    ]
+  },
+  {
+    "id": "LFEEHH",
+    "positionPriority": 
+      "LFEE_E_CTR",
       "LFEE_CTR"
     ]
   },
@@ -30,6 +34,7 @@
   {
     "id": "LFEEKE",
     "positionPriority": [
+      "LFEE_E_CTR",
       "LFEE_CTR"
     ]
   },
@@ -42,12 +47,9 @@
   {
     "id": "LFEEKH",
     "positionPriority": [
+      "LFEE_E_CTR",
       "LFEE_CTR"
     ]
-  },
-  {
-    "id": "LFEEKHNRD1",
-    "positionPriority": []
   },
   {
     "id": "LFEEKN",
@@ -62,16 +64,10 @@
     ]
   },
   {
-    "id": "LFEEKR1",
-    "positionPriority": []
-  },
-  {
     "id": "LFEELD",
-    "positionPriority": []
-  },
-  {
-    "id": "LFEERLM315",
-    "positionPriority": []
+    "positionPriority": [
+      "LFEE_CTR"
+    ]
   },
   {
     "id": "LFEEUB",
@@ -80,12 +76,9 @@
     ]
   },
   {
-    "id": "LFEEUB10",
-    "positionPriority": []
-  },
-  {
     "id": "LFEEUE",
     "positionPriority": [
+      "LFEE_E_CTR",
       "LFEE_CTR"
     ]
   },
@@ -98,6 +91,7 @@
   {
     "id": "LFEEUH",
     "positionPriority": [
+      "LFEE_E_CTR",
       "LFEE_CTR"
     ]
   },
@@ -114,24 +108,18 @@
     ]
   },
   {
-    "id": "LFEEUR1",
-    "positionPriority": []
-  },
-  {
     "id": "LFEEXE",
     "positionPriority": [
+      "LFEE_E_CTR",
       "LFEE_CTR"
     ]
   },
   {
     "id": "LFEEXH",
     "positionPriority": [
+      "LFEE_E_CTR",
       "LFEE_CTR"
     ]
-  },
-  {
-    "id": "LFEEXKHRL",
-    "positionPriority": []
   },
   {
     "id": "LFEEXR",
@@ -140,12 +128,10 @@
     ]
   },
   {
-    "id": "LFEEXR1",
-    "positionPriority": []
-  },
-  {
     "id": "LFEEYB",
-    "positionPriority": []
+    "positionPriority": [
+      "LFEE_CTR"
+    ]
   },
   {
     "id": "LFEEYR",
@@ -197,6 +183,7 @@
     "id": "LFSTRE",
     "positionPriority": [
       "LFST_RE_APP",
+      "LFST_F_APP",
       "LFST_APP",
       "LFEE_CTR"
     ]
@@ -205,6 +192,7 @@
     "id": "LFSTRW",
     "positionPriority": [
       "LFST_RW_APP",
+      "LFST_F_APP",
       "LFST_APP",
       "LFEE_CTR"
     ]
