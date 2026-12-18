@@ -4,4 +4,10 @@
   {"fix": "LUPEN", "routes": "DENEL-LUPEN-OBORN", "givingSector": "EDGG*", "receivingSector": "LFEE*", "adep": "EDDM", "ades": ["LFPG", "LFPB"], "xfl": 340},
   {"fix": "VABEN", "routes": "ANEKI-VABEN-OBORN", "givingSector": "EDGG*", "receivingSector": "LFEE*", "adep": "EDDF", "xfl": 230},
   {"fix": "LUPEN", "routes": "DENEL-LUPEN-OBORN", "givingSector": "EDGG*", "receivingSector": "LFEE*", "adep": ["EDFM", "ETAR", "EDRY"], "xfl": 240}
+  //LOA-EDGG-LFST
+  {"fix": null, "givingSector": "EDGG*", "receivingSector": "LFSTRE", "ades": "LFST", "xfl": 100}
+  {"fix": "MOPAN", "givingSector": "EDGG*", "receivingSector": "LFSTRE", "ades": "EDTL", "xfl": 80}
+  {"fix": ["SUL","KRH"], "givingSector": "EDGG*", "receivingSector": "LFSTRE", "ades": "EDTL", "xfl": 100}
+  {"fix": null, "givingSector": "EDGG*", "receivingSector": "LFST*", "adep": "EDTD", "ades": [EDSB","EDTL"], "xfl": 80}
+  {"fix": null, "givingSector": "EDGG*", "receivingSector": "LFSTRE", "ades": "EDSB", "xfl": 100}
 ]
