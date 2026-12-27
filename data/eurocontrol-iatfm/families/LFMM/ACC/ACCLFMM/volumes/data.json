@@ -289781,6 +289781,168 @@
           "method": "dated-operational-closure/1"
         }
       }
+    },
+    {
+      "id": "iRAW",
+      "label": "iRAW",
+      "sectorIds": [
+        "LFMMA1",
+        "LFMMA2",
+        "LFMMA3",
+        "LFMMA4",
+        "LFMMF1",
+        "LFMMF2",
+        "LFMMF3",
+        "LFMMF4",
+        "LFMMG1",
+        "LFMMG2",
+        "LFMMG3",
+        "LFMMG4",
+        "LFMMLE",
+        "LFMMLO",
+        "LFMMLS",
+        "LFMMM1",
+        "LFMMM2",
+        "LFMMM3",
+        "LFMMM4",
+        "LFMMML",
+        "LFMMMO",
+        "LFMMW1",
+        "LFMMW2",
+        "LFMMW3",
+        "LFMMY1",
+        "LFMMY2",
+        "LFMMY3",
+        "LFMMY4"
+      ],
+      "capacity": {
+        "maxEntryPerHour": 37,
+        "otmv": [
+          {
+            "durationMinutes": 11,
+            "startUtc": "2026-06-11T00:00:00.000Z",
+            "endUtc": "2999-12-31T00:00:00.000Z",
+            "peak": 22,
+            "sustained": 16,
+            "sustainedOccurrence": 5,
+            "sustainedElapsed": 10
+          }
+        ],
+        "otmvSource": "eurocontrol"
+      }
+    },
+    {
+      "id": "iRAE",
+      "label": "iRAE",
+      "sectorIds": [
+        "LFMMA1",
+        "LFMMA2",
+        "LFMMA3",
+        "LFMMA4",
+        "LFMMAJ",
+        "LFMMB1",
+        "LFMMB2",
+        "LFMMB3",
+        "LFMMB4",
+        "LFMMBT",
+        "LFMMD1",
+        "LFMMD2",
+        "LFMMD3",
+        "LFMMD4",
+        "LFMME1",
+        "LFMME2",
+        "LFMME3",
+        "LFMMK1",
+        "LFMMK2",
+        "LFMMK3",
+        "LFMMMN",
+        "LFMMST",
+        "LFMMZH",
+        "LFMMZL"
+      ],
+      "capacity": {
+        "maxEntryPerHour": 40,
+        "otmv": [
+          {
+            "durationMinutes": 11,
+            "startUtc": "2026-06-11T00:00:00.000Z",
+            "endUtc": "2999-12-31T00:00:00.000Z",
+            "peak": 20,
+            "sustained": 17,
+            "sustainedOccurrence": 5,
+            "sustainedElapsed": 10
+          }
+        ],
+        "otmvSource": "eurocontrol"
+      }
+    },
+    {
+      "id": "iMAR",
+      "label": "iMAR",
+      "sectorIds": [
+        "LFMMA1",
+        "LFMMA2",
+        "LFMMA3",
+        "LFMMA4",
+        "LFMMAJ",
+        "LFMMB1",
+        "LFMMB2",
+        "LFMMB3",
+        "LFMMB4",
+        "LFMMBT",
+        "LFMMD1",
+        "LFMMD2",
+        "LFMMD3",
+        "LFMMD4",
+        "LFMME1",
+        "LFMME2",
+        "LFMME3",
+        "LFMMF1",
+        "LFMMF2",
+        "LFMMF3",
+        "LFMMF4",
+        "LFMMG1",
+        "LFMMG2",
+        "LFMMG3",
+        "LFMMG4",
+        "LFMMK1",
+        "LFMMK2",
+        "LFMMK3",
+        "LFMMLE",
+        "LFMMLO",
+        "LFMMLS",
+        "LFMMM1",
+        "LFMMM2",
+        "LFMMM3",
+        "LFMMM4",
+        "LFMMML",
+        "LFMMMN",
+        "LFMMMO",
+        "LFMMST",
+        "LFMMW1",
+        "LFMMW2",
+        "LFMMW3",
+        "LFMMY1",
+        "LFMMY2",
+        "LFMMY3",
+        "LFMMY4",
+        "LFMMZH",
+        "LFMMZL"
+      ],
+      "capacity": {
+        "maxEntryPerHour": 40,
+        "otmv": [
+          {
+            "durationMinutes": 11,
+            "startUtc": "2026-06-11T00:00:00.000Z",
+            "endUtc": "2999-12-31T00:00:00.000Z",
+            "peak": 25,
+            "sustained": 20,
+            "sustainedOccurrence": 5,
+            "sustainedElapsed": 10
+          }
+        ]
+      }
     }
   ]
 }
