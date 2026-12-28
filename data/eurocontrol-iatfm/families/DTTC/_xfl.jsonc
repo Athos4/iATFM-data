@@ -1,0 +1,30 @@
+[
+
+  // LOA-DTTC | 
+  {"fix": "NOLSI", "givingSector": "LIRR*", "receivingSector": "DTTC*", "ades": ["DTTA"], "xfl": 250},
+  {"fix": "ABDAB", "givingSector": "LIRR*", "receivingSector": "DTTC*", "ades": ["DTTA"], "xfl": 230},
+  {"fix": "SUSIP", "givingSector": "LIRR*", "receivingSector": "DTTC*", "ades": ["DTTA"], "xfl": 290},
+  {"fix": "TUPAL", "givingSector": "LIRR*", "receivingSector": "DTTC*", "ades": ["DTNH", "DTMB", "DTTA"], "xfl": 290},
+  {"fix": "TUNEX", "givingSector": "LIRR*", "receivingSector": "DTTC*", "ades": ["DTNH", "DTMB"], "xfl": 310},
+  {"fix": "OSMAR", "givingSector": "DTTC*", "receivingSector": "LIRR*", "ades": ["LIEE", "LIED"], "xfl": 260},
+  {"fix": "NIBEL", "givingSector": "DTTC*", "receivingSector": "LIRR*", "adep": "DTTA", "xfl": 280},
+  {"fix": "TUPAL", "givingSector": "DTTC*", "receivingSector": "LIRR*", "adep": "DTTA", "xfl": 280},
+  {"fix": "SONAK", "givingSector": "DTTC*", "receivingSector": "LMMM*", "adep": "DTTA", "xfl": 230},
+  {"fix": "BABLO", "givingSector": "DTTC*", "receivingSector": "LIRR*", "adep": "DTMB", "xfl": 300},
+  {"fix": "NIBEL", "givingSector": "DTTC*", "receivingSector": "LIRR*", "adep": "DTNH", "xfl": 300},
+  {"fix": "SUSIP", "givingSector": "DTTC*", "receivingSector": "LIRR*", "adep": "DTTA", "xfl": 280},
+  {"fix": "OSMAR", "givingSector": "DTTC*", "receivingSector": "LIRR*", "adep": "DTTA", "xfl": 320},
+  {"fix": "MORJA", "givingSector": "DTTC*", "receivingSector": "DAAA*", "adep": "DTTA", "xfl": 240},
+  {"fix": "MORJA", "givingSector": "DTTC*", "receivingSector": "DAAA*", "adep": "DTKA", "xfl": 100},
+  {"fix": "MORJA", "givingSector": "DAAA*", "receivingSector": "DTTC*", "adep": "DABB", "xfl": 130},
+  {"fix": "MORJA", "givingSector": "DAAA*", "receivingSector": "DTTC*", "ades": ["DTTA"], "xfl": 250},
+  {"fix": "MORJA", "givingSector": "DAAA*", "receivingSector": "DTTC*", "ades": ["DTKA"], "xfl": 110},
+  {"fix": "SONAK", "givingSector": "LMMM*", "receivingSector": "DTTC*", "ades": ["DTTA"], "xfl": 240},
+  {"fix": "RALAK", "givingSector": "LMMM*", "receivingSector": "DTTC*", "ades": ["DTTJ"], "xfl": 180},
+  {"fix": "RALAK", "givingSector": "DTTC*", "receivingSector": "LMMM*", "adep": "DTTJ", "xfl": 170},
+  {"fix": "DAFRI", "givingSector": "DTTC*", "receivingSector": "DAAA*", "adep": "DTTZ", "xfl": 120},
+  {"fix": "BASMO", "givingSector": "DTTC*", "receivingSector": "LMMM*", "adep": "DTMB", "xfl": 130},
+  {"fix": "KRIMA", "givingSector": "DTTC*", "receivingSector": "DAAA*", "ades": ["DAUO"], "xfl": 160},
+  {"fix": "OMENI", "givingSector": "LMMM*", "receivingSector": "DTTC*", "ades": ["DTNH"], "xfl": 180},
+  
+  ]
