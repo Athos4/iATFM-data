@@ -24,7 +24,7 @@
             "end": 32503593600000
           },
           "stateId": "7C931763008509002BC03F32",
-          "name": "NORTHERN SECTOR\NORTHERN LOWER SECTOR + NORTHERN UPPER SECTOR",
+          "name": "NORTHERN SECTOR\nNORTHERN LOWER SECTOR + NORTHERN UPPER SECTOR",
           "referenceLocation": {
             "ref": {
               "$ref": "rl:a0b2256f-0507-47cd-8ed1-574b62716162"
